@@ -7,43 +7,43 @@
    "kind": "price",
    "text": "Past 3 months: +0%; past 12 months: +1% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-27"
+   "publishedAt": "2026-11-30"
   },
   {
    "kind": "price",
-   "text": "Trades +1% vs its 200-day average and -0% from its 52-week high.",
+   "text": "Trades +0% vs its 200-day average and -0% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-27"
+   "publishedAt": "2026-11-30"
   },
   {
    "kind": "news",
    "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
-   "sourceUrl": "https://www.reuters.com/business/blackrock-cools-us-stocks-turns-bullish-short-dated-treasuries-2026-10-13/",
+   "sourceUrl": "https://www.miamiherald.com/news/nation-world/national/article317598733.html",
    "publishedAt": "2026-10-13T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "BlackRock Turns Bullish on Short-Term Treasuries, Downgrades US Stocks",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/blackrock-turns-bullish-short-term-231556208.html",
-   "publishedAt": "2026-10-12T00:00:00+00:00"
+   "text": "F/m US Treasury 3 Month Bill Fund (TBIL) Stock Price, Quote, News & History |...",
+   "sourceUrl": "https://www.benzinga.com/quote/TBIL",
+   "publishedAt": "2026-11-25T10:08:55+00:00"
   },
   {
    "kind": "news",
-   "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/blackrock-cools-us-stocks-turns-075437198.html",
-   "publishedAt": "2026-10-13T00:00:00+00:00"
+   "text": "Average long-term US mortgage rate holds at 7.4%, remaining at highest level in...",
+   "sourceUrl": "https://www.dailypress.net/news/2026/10/average-long-term-us-mortgage-rate-holds-at-7-4-remaining-at-highest-level-in-nearly-3-years/",
+   "publishedAt": "2026-11-30T10:08:55+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.03967501369797699,
-  "p50": 0.02386728868532928,
+  "p50": 0.023648654478231057,
   "p95": 0.05683740053033537,
   "min": -0.0537058890793799,
   "max": 0.06956487375048614,
-  "windows": 1486
+  "windows": 1487
  },
- "asOf": "2026-11-28T03:29:39+00:00",
- "priceAsOf": "2026-11-27",
+ "asOf": "2026-12-01T10:08:55+00:00",
+ "priceAsOf": "2026-11-30",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +3%; past 12 months: +35% (historical closes).",
+   "text": "Past 3 months: +2%; past 12 months: +33% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-27"
+   "publishedAt": "2026-11-30"
   },
   {
    "kind": "price",
-   "text": "Trades +10% vs its 200-day average and -4% from its 52-week high.",
+   "text": "Trades +8% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-27"
+   "publishedAt": "2026-11-30"
+  },
+  {
+   "kind": "news",
+   "text": "Johnson & Johnson delivered 'immaculate' prostate cancer data at ESMO. Here's why investors should care",
+   "sourceUrl": "https://www.msn.com/en-us/money/general/johnson-johnson-delivered-immaculate-prostate-cancer-data-at-esmo-here-s-why-investors-should-care/ar-AA2hOLr6?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-20T10:08:53+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Johnson & Johnson vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-vs-pfizer-healthcare-132502826.html",
+   "publishedAt": "2026-11-23T10:08:53+00:00"
   },
   {
    "kind": "news",
    "text": "Here is What to Know Beyond Why Johnson & Johnson (JNJ) is a Trending Stock",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/here-is-what-to-know-beyond-why-johnson-johnson-jnj-is-a-trending-stock/ar-AA2hCHEz?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-18T03:29:37+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Stock May Still Trade Below Fair Value Despite TREMFYA Trial News",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-may-200856863.html",
-   "publishedAt": "2026-11-25T03:29:37+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "3 Reasons Johnson & Johnson Is Still a Buy With Its Stock Near a Record High",
-   "sourceUrl": "https://www.fool.com/investing/2026/09/30/3-reasons-johnson-johnson-is-still-a-buy-with-its/",
-   "publishedAt": "2026-09-30T00:00:00+00:00"
+   "publishedAt": "2026-11-18T10:08:53+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5644587720164707,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1486
+  "windows": 1487
  },
- "asOf": "2026-11-28T03:29:37+00:00",
- "priceAsOf": "2026-11-27",
+ "asOf": "2026-12-01T10:08:53+00:00",
+ "priceAsOf": "2026-11-30",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

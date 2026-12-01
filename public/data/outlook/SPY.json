@@ -1,49 +1,49 @@
 {
  "ticker": "SPY",
  "name": "S&P 500 ETF",
- "outlook": "Cautious",
+ "outlook": "Positive",
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +9% (historical closes).",
+   "text": "Past 3 months: -4%; past 12 months: +9% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-27"
+   "publishedAt": "2026-11-30"
   },
   {
    "kind": "price",
-   "text": "Trades -0% vs its 200-day average and -7% from its 52-week high.",
+   "text": "Trades +0% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-27"
+   "publishedAt": "2026-11-30"
   },
   {
    "kind": "news",
-   "text": "Is investing in an S&P 500 ETF really enough? Here's my honest take.",
-   "sourceUrl": "https://www.msn.com/en-us/money/investment/is-investing-in-an-s-p-500-etf-really-enough-here-s-my-honest-take/ar-AA2hLDgu?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-20T03:29:38+00:00"
+   "text": "Stock market today: S&P 500, Nasdaq futures rise as market looks to add to last week\u2019s big gains; Nvidia shares remain under pressure",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/stock-market-today-major-indexes-rise-as-market-looks-to-add-to-last-week-s-big-gains-anthropic-shares-surge/ar-AA2iyhAu?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-14T10:08:54+00:00"
   },
   {
    "kind": "news",
-   "text": "Should State Street SPDR S&P 500 ETF Trust (SPY) be on your investing radar?",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/should-state-street-spdr-s-p-500-etf-trust-spy-be-on-your-investing-radar/ar-AA2imdQr?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-11T03:29:38+00:00"
+   "text": "Big Short investor Steve Eisman recommends these 4 types of investments to navigate the S&P 500 correction",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/big-short-investor-steve-eisman-recommends-these-4-types-of-investments-to-navigate-the-s-p-500-correction/ar-AA2ivdzJ?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-30T10:08:54+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock market today: Dow, S&P 500, Nasdaq futures fall as traders bet on December Fed hike; Trump tells Huang to 'just tell the truth'\u2014DELL, WDAY, ADSK in focus (updated)",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/stock-market-today-dow-jones-s-p-500-futures-fall-as-traders-bet-on-december-fed-hike-trump-tells-huang-to-just-tell-the-truth-dell-wday-adsk-in-focus/ar-AA2ic7xN?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-26T03:29:38+00:00"
+   "text": "As S&P 500 caps awful November, this signal bodes well for growth stocks",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/as-s-p-500-caps-awful-november-this-signal-bodes-well-for-growth-stocks/ar-AA2iyMmo?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-16T10:08:54+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.12528521710093932,
-  "p50": 0.18292618400604033,
+  "p50": 0.18281395879136242,
   "p95": 0.4046160449889973,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1486
+  "windows": 1487
  },
- "asOf": "2026-11-28T03:29:38+00:00",
- "priceAsOf": "2026-11-27",
+ "asOf": "2026-12-01T10:08:54+00:00",
+ "priceAsOf": "2026-11-30",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
