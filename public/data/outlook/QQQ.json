@@ -5,51 +5,51 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -8%; past 12 months: +8% (historical closes).",
+   "text": "Past 3 months: -6%; past 12 months: +8% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "price",
-   "text": "Trades -4% vs its 200-day average and -13% from its 52-week high.",
+   "text": "Trades -3% vs its 200-day average and -12% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "price",
    "text": "Recent volatility is high (41% annualised over 30 days).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "news",
-   "text": "iShares Nasdaq 100 ETF (IQQ) Stock Price, Quote, News & History | Benzinga",
-   "sourceUrl": "https://www.benzinga.com/quote/IQQ",
-   "publishedAt": "2026-11-25T10:08:54+00:00"
+   "text": "Stock market today: Dow, S&P 500 and Nasdaq 100 futures rise as investors focus on Jensen Huang",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-s-p-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang/vi-AA2iDf1u?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-01T16:59:58+00:00"
   },
   {
    "kind": "news",
-   "text": "ProShares Nasdaq-100 Autocallable Income ETF (ACQQ) Stock Price, Quote, News &...",
-   "sourceUrl": "https://www.benzinga.com/quote/ACQQ",
-   "publishedAt": "2026-11-25T10:08:54+00:00"
+   "text": "Stock market today: Dow, S&P 500, Nasdaq 100 futures rise as tech stocks gain ground",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-s-p-500-nasdaq-100-futures-rise-as-tech-stocks-gain-ground/vi-AA2iypuY?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-30T16:59:58+00:00"
   },
   {
    "kind": "news",
-   "text": "State Street SPDR Portfolio Nasdaq 100 ETF (QNDX) Stock Price, Quote, News &...",
-   "sourceUrl": "https://www.benzinga.com/quote/QNDX",
-   "publishedAt": "2026-11-27T10:08:54+00:00"
+   "text": "Anthropic is headed for the Nasdaq-100. Here's what that means for QQQ investors.",
+   "sourceUrl": "https://www.msn.com/en-us/technology/tech-companies/anthropic-is-headed-for-the-nasdaq-100-here-s-what-that-means-for-qqq-investors/ar-AA2irfnq?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-29T16:59:58+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.2385645929161887,
-  "p50": 0.25280093044485397,
+  "p50": 0.25271948237354036,
   "p95": 0.5029636310097276,
   "min": -0.3475838939819028,
   "max": 0.9043423510863611,
-  "windows": 1487
+  "windows": 1489
  },
- "asOf": "2026-12-01T10:08:54+00:00",
- "priceAsOf": "2026-11-30",
+ "asOf": "2026-12-02T16:59:58+00:00",
+ "priceAsOf": "2026-12-02",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

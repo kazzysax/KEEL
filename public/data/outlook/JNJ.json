@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +2%; past 12 months: +33% (historical closes).",
+   "text": "Past 3 months: -2%; past 12 months: +34% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "price",
    "text": "Trades +8% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
-  },
-  {
-   "kind": "news",
-   "text": "Johnson & Johnson delivered 'immaculate' prostate cancer data at ESMO. Here's why investors should care",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/johnson-johnson-delivered-immaculate-prostate-cancer-data-at-esmo-here-s-why-investors-should-care/ar-AA2hOLr6?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-20T10:08:53+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Johnson & Johnson vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-vs-pfizer-healthcare-132502826.html",
-   "publishedAt": "2026-11-23T10:08:53+00:00"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "news",
    "text": "Here is What to Know Beyond Why Johnson & Johnson (JNJ) is a Trending Stock",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/here-is-what-to-know-beyond-why-johnson-johnson-jnj-is-a-trending-stock/ar-AA2hCHEz?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-18T10:08:53+00:00"
+   "publishedAt": "2026-11-17T00:00:00+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Johnson & Johnson (JNJ) Could Be 42% Below Fair Value As FDA Approval Fuels Debate",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-42-130844146.html",
+   "publishedAt": "2026-12-01T16:59:57+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Should You Be Worried About Johnson & Johnson Stock?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/worried-johnson-johnson-stock-134713402.html",
+   "publishedAt": "2026-11-23T16:59:57+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.08585704544293926,
-  "p50": 0.08468853936662724,
+  "p50": 0.08489853839763595,
   "p95": 0.5644587720164707,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1487
+  "windows": 1489
  },
- "asOf": "2026-12-01T10:08:53+00:00",
- "priceAsOf": "2026-11-30",
+ "asOf": "2026-12-02T16:59:57+00:00",
+ "priceAsOf": "2026-12-02",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

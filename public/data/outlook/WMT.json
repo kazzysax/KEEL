@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +24%; past 12 months: +20% (historical closes).",
+   "text": "Past 3 months: +21%; past 12 months: +16% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "price",
-   "text": "Trades +10% vs its 200-day average and -3% from its 52-week high.",
+   "text": "Trades +8% vs its 200-day average and -4% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "news",
-   "text": "Walmart Stock Looks Like a Good Choice for Some Investors Amid Multiple, Strong,...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-stock-looks-good-choice-200247800.html",
-   "publishedAt": "2026-11-30T20:08:52+00:00"
+   "text": "Walmart strikes gold: first golden cross since 2022",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/walmart-strikes-gold-first-golden-cross-since-2022/ar-AA2iHAR0?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-30T16:59:56+00:00"
   },
   {
    "kind": "news",
-   "text": "Why Is Walmart Stock Falling on Monday? - Walmart (NASDAQ:WMT)",
-   "sourceUrl": "https://www.benzinga.com/trading-ideas/movers/26/11/63717022/why-is-walmart-stock-falling-on-monday",
-   "publishedAt": "2026-11-30T18:08:52+00:00"
+   "text": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
+   "sourceUrl": "https://247wallst.com/investing/2026/11/28/walmart-is-now-a-1-trillion-stock-at-51-times-earnings-time-to-take-profits/",
+   "publishedAt": "2026-11-29T16:59:56+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart Inc (WMT) Stock Price, Trades & News | GuruFocus",
-   "sourceUrl": "https://www.gurufocus.com/stock/WMT/summary",
-   "publishedAt": "2026-11-30T10:08:52+00:00"
+   "text": "Why is Walmart stock falling despite Q3 earnings beat, raised outlook?",
+   "sourceUrl": "https://www.msn.com/en-us/money/other/why-is-walmart-stock-falling-despite-q3-earnings-beat-raised-outlook/ar-AA2hNvv1?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-19T16:59:56+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.0657683491818879,
-  "p50": 0.20159275202577143,
+  "p50": 0.20040159287204773,
   "p95": 0.643458915432273,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1487
+  "windows": 1489
  },
- "asOf": "2026-12-01T10:08:52+00:00",
- "priceAsOf": "2026-11-30",
+ "asOf": "2026-12-02T16:59:56+00:00",
+ "priceAsOf": "2026-12-02",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

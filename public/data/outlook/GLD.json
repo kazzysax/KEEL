@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -19%; past 12 months: -13% (historical closes).",
+   "text": "Past 3 months: -17%; past 12 months: -14% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "price",
    "text": "Trades -17% vs its 200-day average and -33% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "news",
-   "text": "Gold price today: Gold falls 1.78% on November 30, 2026",
-   "sourceUrl": "https://www.msn.com/en-us/money/economy/gold-price-today-on-november-30-2026/ar-AA2ixMBd?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-09T10:08:54+00:00"
+   "text": "Gold Price Today on December 02, 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-02-110922996.html",
+   "publishedAt": "2026-12-02T10:59:59+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price today, Tuesday, November 17, 2026: Gold opens at lowest price since September 29, 2025",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-november-17-2026-gold-opens-at-lowest-price-since-september-29-2025-121421264.html",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
+   "text": "Blue Gold (BGL) Stock Price, Quote, News & History | Benzinga",
+   "sourceUrl": "https://www.benzinga.com/quote/BGL",
+   "publishedAt": "2026-11-29T16:59:59+00:00"
   },
   {
    "kind": "news",
-   "text": "Why Has The Price Of Gold Declined So Substantially?",
-   "sourceUrl": "https://www.forbes.com/sites/johntamny/2026/11/29/why-has-the-price-of-gold-declined-so-substantially/",
-   "publishedAt": "Opinion1 day ago"
+   "text": "iShares Gold Trust Micro Shares (IAUM) Stock Price, Quote, News & History |...",
+   "sourceUrl": "https://www.benzinga.com/quote/IAUM",
+   "publishedAt": "2026-11-30T16:59:59+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07504209003815043,
-  "p50": 0.1291275536453964,
+  "p5": -0.07540650540523608,
+  "p50": 0.12890719087097868,
   "p95": 0.5884083775183933,
   "min": -0.15245530480633074,
   "max": 0.9548598237884027,
-  "windows": 1487
+  "windows": 1489
  },
- "asOf": "2026-12-01T10:08:55+00:00",
- "priceAsOf": "2026-11-30",
+ "asOf": "2026-12-02T16:59:59+00:00",
+ "priceAsOf": "2026-12-02",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

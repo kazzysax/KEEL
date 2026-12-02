@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -4%; past 12 months: +9% (historical closes).",
+   "text": "Past 3 months: -3%; past 12 months: +10% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "price",
-   "text": "Trades +0% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades +1% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-11-30"
+   "publishedAt": "2026-12-02"
   },
   {
    "kind": "news",
-   "text": "Stock market today: S&P 500, Nasdaq futures rise as market looks to add to last week\u2019s big gains; Nvidia shares remain under pressure",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/stock-market-today-major-indexes-rise-as-market-looks-to-add-to-last-week-s-big-gains-anthropic-shares-surge/ar-AA2iyhAu?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-14T10:08:54+00:00"
+   "text": "Here's what history says December will bring for the Vanguard S&P 500 ETF",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/here-s-what-history-says-december-will-bring-for-the-vanguard-s-p-500-etf/ar-AA2izjr6?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-01T16:59:58+00:00"
   },
   {
    "kind": "news",
-   "text": "Big Short investor Steve Eisman recommends these 4 types of investments to navigate the S&P 500 correction",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/big-short-investor-steve-eisman-recommends-these-4-types-of-investments-to-navigate-the-s-p-500-correction/ar-AA2ivdzJ?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-30T10:08:54+00:00"
+   "text": "Should Vanguard S&P 500 ETF investors be worried about the downturn in Nvidia and AI stocks?",
+   "sourceUrl": "https://www.msn.com/en-us/technology/tech-companies/should-vanguard-s-p-500-etf-investors-be-worried-about-the-downturn-in-nvidia-and-ai-stocks/ar-AA2i9qgF?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-25T16:59:58+00:00"
   },
   {
    "kind": "news",
-   "text": "As S&P 500 caps awful November, this signal bodes well for growth stocks",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/as-s-p-500-caps-awful-november-this-signal-bodes-well-for-growth-stocks/ar-AA2iyMmo?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-16T10:08:54+00:00"
+   "text": "Stock market today: Dow, S&P 500 and Nasdaq 100 futures rise as investors focus on Jensen Huang hearings \u2014 NVDA, MRVL, RBRK in spotlight (updated)",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-s-p-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight-updated/ar-AA2iCn2X?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-01T16:59:58+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.12528521710093932,
-  "p50": 0.18281395879136242,
+  "p50": 0.18255698747450833,
   "p95": 0.4046160449889973,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1487
+  "windows": 1489
  },
- "asOf": "2026-12-01T10:08:54+00:00",
- "priceAsOf": "2026-11-30",
+ "asOf": "2026-12-02T16:59:58+00:00",
+ "priceAsOf": "2026-12-02",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
