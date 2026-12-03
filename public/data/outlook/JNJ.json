@@ -5,45 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -2%; past 12 months: +34% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +31% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
   },
   {
    "kind": "price",
-   "text": "Trades +8% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades +5% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
   },
   {
-   "kind": "news",
-   "text": "Here is What to Know Beyond Why Johnson & Johnson (JNJ) is a Trending Stock",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/here-is-what-to-know-beyond-why-johnson-johnson-jnj-is-a-trending-stock/ar-AA2hCHEz?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Could Be 42% Below Fair Value As FDA Approval Fuels Debate",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-42-130844146.html",
-   "publishedAt": "2026-12-01T16:59:57+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Should You Be Worried About Johnson & Johnson Stock?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/worried-johnson-johnson-stock-134713402.html",
-   "publishedAt": "2026-11-23T16:59:57+00:00"
+   "kind": "note",
+   "text": "No headlines could be fetched, so this outlook uses price data only.",
+   "sourceUrl": null,
+   "publishedAt": null
   }
  ],
  "historical12m": {
   "p5": -0.08585704544293926,
-  "p50": 0.08489853839763595,
+  "p50": 0.0849671898637041,
   "p95": 0.5644587720164707,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1489
+  "windows": 1490
  },
- "asOf": "2026-12-02T16:59:57+00:00",
- "priceAsOf": "2026-12-02",
+ "asOf": "2026-12-03T21:09:04+00:00",
+ "priceAsOf": "2026-12-03",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

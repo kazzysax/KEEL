@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: -2% (historical closes).",
+   "text": "Past 3 months: -8%; past 12 months: -4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
   },
   {
    "kind": "price",
-   "text": "Trades +6% vs its 200-day average and -15% from its 52-week high.",
+   "text": "Trades +5% vs its 200-day average and -16% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
   },
   {
    "kind": "news",
-   "text": "Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now?",
-   "sourceUrl": "https://www.fool.com/investing/2026/11/26/tech-stock-sell-off-down-13-is-microsoft-a-buy-now/",
-   "publishedAt": "2026-11-27T16:59:56+00:00"
+   "text": "Microsoft Stock Is Approaching a Potential 2027 Breakout",
+   "sourceUrl": "https://247wallst.com/investing/2026/12/01/microsoft-stock-is-approaching-a-potential-2027-breakout/",
+   "publishedAt": "2026-12-01T15:03:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Bank of America sends strong signal to Microsoft stock investors",
-   "sourceUrl": "https://www.msn.com/en-us/news/money/bank-of-america-sends-strong-signal-to-microsoft-stock-investors/ar-AA2hYYao?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-22T16:59:56+00:00"
+   "text": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
+   "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/",
+   "publishedAt": "2026-12-03T16:13:00+00:00"
   },
   {
    "kind": "news",
-   "text": "What's going on with Microsoft stock today?",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/what-s-going-on-with-microsoft-stock-today/ar-AA2idK9o?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-25T16:59:56+00:00"
+   "text": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-is-now-down-for-2026-heres-where-i-stand-on-it/ar-AA2iEwNR",
+   "publishedAt": "2026-12-02T00:19:02+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5868933193675474,
   "min": -0.35316074795396846,
   "max": 0.7731916500710374,
-  "windows": 1489
+  "windows": 1490
  },
- "asOf": "2026-12-02T16:59:56+00:00",
- "priceAsOf": "2026-12-02",
+ "asOf": "2026-12-03T21:09:02+00:00",
+ "priceAsOf": "2026-12-03",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

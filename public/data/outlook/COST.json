@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +17%; past 12 months: +20% (historical closes).",
+   "text": "Past 3 months: +18%; past 12 months: +19% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
   },
   {
    "kind": "price",
-   "text": "Trades +11% vs its 200-day average and -2% from its 52-week high.",
+   "text": "Trades +12% vs its 200-day average and -2% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
+  },
+  {
+   "kind": "news",
+   "text": "Michael Burry Is Shorting Costco on Valuation Concerns. How You Should View COST...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-costco-valuation-132107381.html",
+   "publishedAt": "2026-12-03T13:09:03+00:00"
   },
   {
    "kind": "news",
    "text": "Costco Wholesale Corp (COST) Stock Price, Trades & News | GuruFocus",
    "sourceUrl": "https://www.gurufocus.com/stock/COST/summary",
-   "publishedAt": "2026-11-29T16:59:57+00:00"
+   "publishedAt": "2026-11-29T21:09:03+00:00"
   },
   {
    "kind": "news",
-   "text": "BTIG Raises Its Costco Target to $1,275. Is It Still Too Low?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/btig-raises-costco-target-1-090229022.html",
-   "publishedAt": "2026-12-02T08:59:57+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Costco Wholesale Corporation Stock: Is COST Outperforming the Consumer Staples...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-corporation-stock-cost-123457989.html",
-   "publishedAt": "2026-11-27T16:59:57+00:00"
+   "text": "5 Hands-Down Best New Costco Wines Of 2026",
+   "sourceUrl": "https://www.yahoo.com/lifestyle/food-drink/articles/5-hands-down-best-costco-130000977.html",
+   "publishedAt": "2026-12-03T13:09:03+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.6611386612540642,
   "min": -0.1967779267526213,
   "max": 0.7517844965197293,
-  "windows": 1489
+  "windows": 1490
  },
- "asOf": "2026-12-02T16:59:57+00:00",
- "priceAsOf": "2026-12-02",
+ "asOf": "2026-12-03T21:09:03+00:00",
+ "priceAsOf": "2026-12-03",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
