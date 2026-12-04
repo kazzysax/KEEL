@@ -16,10 +16,22 @@
    "publishedAt": "2026-12-03"
   },
   {
-   "kind": "note",
-   "text": "No headlines could be fetched, so this outlook uses price data only.",
-   "sourceUrl": null,
-   "publishedAt": null
+   "kind": "news",
+   "text": "Here's what history says December will bring for the Vanguard S&P 500 ETF",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/here-s-what-history-says-december-will-bring-for-the-vanguard-s-p-500-etf/ar-AA2izjr6?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-01T10:47:37+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Got $1,000? This dividend ETF hit a new high while the S&P 500 slid into a correction",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/got-1-000-this-dividend-etf-hit-a-new-high-while-the-s-p-500-slid-into-a-correction/ar-AA2iCDYv?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-02T10:47:37+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Is Investing in an S&P 500 ETF Really Enough? Here's My Honest Take.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/is-investing-in-an-s-p-500-etf-really-enough-here-s-my-honest-take/ar-AA2hLDgu?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-19T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -30,7 +42,7 @@
   "max": 0.7750444604115636,
   "windows": 1490
  },
- "asOf": "2026-12-03T21:09:04+00:00",
+ "asOf": "2026-12-04T10:47:37+00:00",
  "priceAsOf": "2026-12-03",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
