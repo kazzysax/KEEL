@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -8%; past 12 months: -4% (historical closes).",
+   "text": "Past 3 months: -10%; past 12 months: -5% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-03"
+   "publishedAt": "2026-12-04"
   },
   {
    "kind": "price",
-   "text": "Trades +5% vs its 200-day average and -16% from its 52-week high.",
+   "text": "Trades +1% vs its 200-day average and -19% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-03"
+   "publishedAt": "2026-12-04"
   },
   {
    "kind": "news",
-   "text": "Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now?",
-   "sourceUrl": "https://www.fool.com/investing/2026/11/26/tech-stock-sell-off-down-13-is-microsoft-a-buy-now/",
-   "publishedAt": "2026-11-27T10:47:35+00:00"
+   "text": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
+   "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/",
+   "publishedAt": "2026-12-03T16:13:00+00:00"
   },
   {
    "kind": "news",
-   "text": "What's going on with Microsoft stock today?",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/what-s-going-on-with-microsoft-stock-today/ar-AA2idK9o?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-26T10:47:35+00:00"
+   "text": "Microsoft stock was dodging the AI selloff. Not anymore.",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/microsoft-stock-was-dodging-the-ai-selloff-not-anymore/ar-AA2iRMI6",
+   "publishedAt": "2026-12-04T15:45:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Microsoft\u2019s stock is charging back. Here\u2019s the case for it to rally another 30%.",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/microsoft-s-stock-is-charging-back-here-s-the-case-for-it-to-rally-another-30/ar-AA29MGk4?ocid=BingNewsVerp",
-   "publishedAt": "2026-08-10T00:00:00+00:00"
+   "text": "Microsoft stock plunges: What's going on?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-plunges-whats-going-on/ar-AA2iTiTH",
+   "publishedAt": "2026-12-04T19:16:50+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.22099679238567715,
-  "p50": 0.20249283369730486,
+  "p50": 0.20141598431812624,
   "p95": 0.5868933193675474,
   "min": -0.35316074795396846,
   "max": 0.7731916500710374,
-  "windows": 1490
+  "windows": 1491
  },
- "asOf": "2026-12-04T10:47:35+00:00",
- "priceAsOf": "2026-12-03",
+ "asOf": "2026-12-05T03:01:33+00:00",
+ "priceAsOf": "2026-12-04",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

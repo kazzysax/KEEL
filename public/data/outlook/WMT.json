@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +16%; past 12 months: +13% (historical closes).",
+   "text": "Past 3 months: +18%; past 12 months: +12% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-03"
+   "publishedAt": "2026-12-04"
   },
   {
    "kind": "price",
-   "text": "Trades +6% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades +7% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-03"
+   "publishedAt": "2026-12-04"
+  },
+  {
+   "kind": "news",
+   "text": "Walmart Inc (WMT)",
+   "sourceUrl": "https://www.morningstar.com/stocks/xnas/wmt/quote",
+   "publishedAt": "2026-12-04T03:01:33+00:00"
   },
   {
    "kind": "news",
    "text": "Walmart Is a Great Business. Is It a Great Stock for 2027? | The Motley Fool",
    "sourceUrl": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/",
-   "publishedAt": "2026-11-29T10:47:35+00:00"
+   "publishedAt": "2026-11-29T03:01:33+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart Stock Looks Like a Good Choice for Some Investors Amid Multiple, Strong,...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-stock-looks-good-choice-200247800.html",
-   "publishedAt": "2026-11-30T10:47:35+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Walmart (WMT) Executive Vice President Daniel Bartlett Sells 3,220 Shares",
-   "sourceUrl": "https://www.gurufocus.com/news/9239017/walmart-wmt-executive-vice-president-daniel-bartlett-sells-3220-shares",
-   "publishedAt": "2026-12-03T23:47:35+00:00"
+   "text": "Former Walmart Chief Doug McMillon Named Director at Disney",
+   "sourceUrl": "https://armoneyandpolitics.com/mcmillon-director-disney/",
+   "publishedAt": "2026-12-04T16:01:33+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.0657683491818879,
-  "p50": 0.20040159287204773,
+  "p50": 0.2003061165820419,
   "p95": 0.643458915432273,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1490
+  "windows": 1491
  },
- "asOf": "2026-12-04T10:47:35+00:00",
- "priceAsOf": "2026-12-03",
+ "asOf": "2026-12-05T03:01:33+00:00",
+ "priceAsOf": "2026-12-04",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
