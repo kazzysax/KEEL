@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -10%; past 12 months: -5% (historical closes).",
+   "text": "Past 3 months: -7%; past 12 months: -4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "price",
-   "text": "Trades +1% vs its 200-day average and -19% from its 52-week high.",
+   "text": "Trades +3% vs its 200-day average and -17% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
-  },
-  {
-   "kind": "news",
-   "text": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
-   "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/",
-   "publishedAt": "2026-12-03T16:13:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Microsoft stock was dodging the AI selloff. Not anymore.",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/microsoft-stock-was-dodging-the-ai-selloff-not-anymore/ar-AA2iRMI6",
-   "publishedAt": "2026-12-04T15:45:00+00:00"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "news",
    "text": "Microsoft stock plunges: What's going on?",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-plunges-whats-going-on/ar-AA2iTiTH",
-   "publishedAt": "2026-12-04T19:16:50+00:00"
+   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-plunges-whats-going-on/ar-AA2iTiTH?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-05T07:16:12+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "3 reasons Microsoft could be a millionaire-maker stock and 1 reason it might not",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/3-reasons-microsoft-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/ar-AA2iVn4g?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-06T07:16:12+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Is Microsoft the best big tech stock to buy now?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/is-microsoft-the-best-big-tech-stock-to-buy-now/ar-AA2i9Cor?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-25T07:16:12+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5868933193675474,
   "min": -0.35316074795396846,
   "max": 0.7731916500710374,
-  "windows": 1491
+  "windows": 1492
  },
- "asOf": "2026-12-05T03:01:33+00:00",
- "priceAsOf": "2026-12-04",
+ "asOf": "2026-12-08T07:16:13+00:00",
+ "priceAsOf": "2026-12-07",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

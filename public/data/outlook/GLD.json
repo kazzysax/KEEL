@@ -5,45 +5,39 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -15%; past 12 months: -10% (historical closes).",
+   "text": "Past 3 months: -13%; past 12 months: -11% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "price",
    "text": "Trades -13% vs its 200-day average and -30% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "news",
-   "text": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html",
-   "publishedAt": "2026-12-01T03:01:36+00:00"
+   "text": "Gold price today: Gold falls 1.78% on November 30, 2026",
+   "sourceUrl": "https://www.msn.com/en-us/news/money/gold-price-today-on-november-30-2026/ar-AA2ixMBd?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-01T07:16:16+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price today, Tuesday, November 17, 2026: Gold opens at lowest price since September 29, 2025",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-november-17-2026-gold-opens-at-lowest-price-since-september-29-2025-121421264.html",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-4-2026-gold-opens-higher-again-ahead-of-nov-employment-report-121404294.html",
-   "publishedAt": "2026-11-21T03:01:36+00:00"
+   "text": "Gold price today: Gold rises 2.95% on December 03, 2026",
+   "sourceUrl": "https://www.msn.com/en-au/money/general/gold-price-today-gold-rises-2-95-on-december-03-2026/ar-AA2iLPG5?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-04T07:16:16+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.0756607969023173,
+  "p5": -0.07567356422896976,
   "p50": 0.12734320006109612,
   "p95": 0.5884083775183933,
   "min": -0.15245530480633074,
   "max": 0.9548598237884027,
-  "windows": 1491
+  "windows": 1492
  },
- "asOf": "2026-12-05T03:01:36+00:00",
- "priceAsOf": "2026-12-04",
+ "asOf": "2026-12-08T07:16:16+00:00",
+ "priceAsOf": "2026-12-07",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

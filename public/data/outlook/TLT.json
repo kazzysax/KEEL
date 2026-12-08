@@ -5,45 +5,39 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -2%; past 12 months: -6% (historical closes).",
+   "text": "Past 3 months: -2%; past 12 months: -5% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "price",
-   "text": "Trades -3% vs its 200-day average and -9% from its 52-week high.",
+   "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "news",
-   "text": "Dollar Drops as US Nov Payrolls Unexpectedly Fall",
-   "sourceUrl": "https://finance.yahoo.com/markets/currencies/articles/dollar-drops-us-nov-payrolls-203201664.html",
-   "publishedAt": "2026-12-04T21:01:38+00:00"
+   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+   "publishedAt": "2026-10-01T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold soars as Bitcoin plunges 11%, USD hits new 20-month high | FXStreet",
-   "sourceUrl": "https://www.fxstreet.com/news/gold-soars-as-bitcoin-plunges-11-usd-hits-new-20-month-high-202612031945",
-   "publishedAt": "2026-12-04T03:01:38+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Tuya Reports Second Quarter 2026 Unaudited Financial Results",
-   "sourceUrl": "https://pr.bakercityherald.com/article/Tuya-Reports-Second-Quarter-2026-Unaudited-Financial-Results/6a8ccdc95b3d9368bc02268b",
-   "publishedAt": "2026-12-02T03:01:38+00:00"
+   "text": "T. Rowe Price Group (TROW) Keeps Bearish View On US Treasuries",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-141437699.html",
+   "publishedAt": "2026-11-17T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.2653597325769289,
-  "p50": -0.061880311430110746,
+  "p50": -0.06182774703576277,
   "p95": 0.07878644179541117,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1491
+  "windows": 1492
  },
- "asOf": "2026-12-05T03:01:38+00:00",
- "priceAsOf": "2026-12-04",
+ "asOf": "2026-12-08T07:16:17+00:00",
+ "priceAsOf": "2026-12-07",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

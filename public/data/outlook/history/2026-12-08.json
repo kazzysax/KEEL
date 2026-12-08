@@ -1,0 +1,648 @@
+{
+ "schema": 1,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T07:16:17+00:00",
+ "agent": "keel-outlook",
+ "priceAsOf": "2026-12-07",
+ "pricesRefreshed": true,
+ "refreshFailed": [],
+ "counts": {
+  "Positive": 5,
+  "Neutral": 3,
+  "Cautious": 5
+ },
+ "reportHash": "0x14776892f6893f02c2d04c773c039194b28df32d46f62f67072c6a1487901458",
+ "outlooks": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "outlook": "Positive",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: +11%; past 12 months: +25% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +14% vs its 200-day average and -3% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Apple Inc (AAPL) Stock Price, Trades & News | GuruFocus",
+     "sourceUrl": "https://www.gurufocus.com/stock/AAPL/summary",
+     "publishedAt": "2026-12-08T00:16:12+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+     "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/prediction-apple-stock-worth-much-115002529.html",
+     "publishedAt": "2026-12-05T07:16:12+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "AAPL Stock Price | Apple Inc. Stock Quote (U.S.: Nasdaq) | MarketWatch",
+     "sourceUrl": "https://www.marketwatch.com/investing/stock/aapl",
+     "publishedAt": "2026-12-07T07:16:12+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.08005662557204063,
+    "p50": 0.23224909840905528,
+    "p95": 0.6768451882383497,
+    "min": -0.3017231649837372,
+    "max": 1.2015402862477123,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:12+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "outlook": "Neutral",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -7%; past 12 months: -4% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +3% vs its 200-day average and -17% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Microsoft stock plunges: What's going on?",
+     "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-plunges-whats-going-on/ar-AA2iTiTH?ocid=BingNewsVerp",
+     "publishedAt": "2026-12-05T07:16:12+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "3 reasons Microsoft could be a millionaire-maker stock and 1 reason it might not",
+     "sourceUrl": "https://www.msn.com/en-us/news/other/3-reasons-microsoft-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/ar-AA2iVn4g?ocid=BingNewsVerp",
+     "publishedAt": "2026-12-06T07:16:12+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Is Microsoft the best big tech stock to buy now?",
+     "sourceUrl": "https://www.msn.com/en-us/news/other/is-microsoft-the-best-big-tech-stock-to-buy-now/ar-AA2i9Cor?ocid=BingNewsVerp",
+     "publishedAt": "2026-11-25T07:16:12+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.22099679238567715,
+    "p50": 0.20141598431812624,
+    "p95": 0.5868933193675474,
+    "min": -0.35316074795396846,
+    "max": 0.7731916500710374,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:13+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "outlook": "Positive",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: +19%; past 12 months: +10% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +6% vs its 200-day average and -6% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
+     "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html",
+     "publishedAt": "2026-12-07T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Walmart (WMT) Forms Golden Cross, but GF Value Flags Stock as Modestly...",
+     "sourceUrl": "https://www.gurufocus.com/news/9235162/walmart-wmt-forms-golden-cross-but-gf-value-flags-stock-as-modestly-overvalued",
+     "publishedAt": "2026-12-02T07:16:13+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Walmart CEO Doug McMillon Announces Surprise Retirement",
+     "sourceUrl": "https://www.post-journal.com/news/business/2025/11/walmart-ceo-doug-mcmillon-announces-surprise-retirement/",
+     "publishedAt": "2026-12-04T07:16:13+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.0657683491818879,
+    "p50": 0.2003061165820419,
+    "p95": 0.643458915432273,
+    "min": -0.1511637091502398,
+    "max": 0.9019919854400682,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:13+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco",
+   "outlook": "Positive",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: +20%; past 12 months: +23% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +12% vs its 200-day average and -2% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Costco's Earnings And What I Am Doing With The Special Dividend (Rating Downgrade)",
+     "sourceUrl": "https://seekingalpha.com/article/4975119-costcos-earnings-and-what-i-am-doing-with-the-special-dividend-rating-downgrade",
+     "publishedAt": "2026-12-07T07:16:13+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Costco Stock: Why Membership Renewal Rates Matter to Investors",
+     "sourceUrl": "https://www.analyticsinsight.net/stocks/costco-stock-why-membership-renewal-rates-matter-to-investors",
+     "publishedAt": "2026-12-01T07:16:13+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Costco just made a new all-time high after announcing a $30-per-share special dividend. Is the stock a buy before Dec. 10?",
+     "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/costco-just-made-a-new-all-time-high-after-announcing-a-30-per-share-special-dividend-is-the-stock-a-buy-before-dec-10/ar-AA2hRtQg?ocid=BingNewsVerp",
+     "publishedAt": "2026-11-20T00:00:00+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.08430635289771304,
+    "p50": 0.21073081662037652,
+    "p95": 0.6611386612540642,
+    "min": -0.1967779267526213,
+    "max": 0.7517844965197293,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:13+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "outlook": "Positive",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: +10%; past 12 months: +39% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +14% vs its 200-day average and -3% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends",
+     "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-bank-america-chevron-193730631.html",
+     "publishedAt": "2026-11-27T07:16:14+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Would Need.",
+     "sourceUrl": "https://www.fool.com/investing/2026/12/02/it-s-too-late-to-buy-coca-cola-for-its-dec-15-dividend-but-you-can-still-collect-usd1-000-in-yearly-dividends-here-s-how-many-shares-you-need/",
+     "publishedAt": "2026-12-03T07:16:14+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "What Is Coca-Cola (KO) Signaling By Lifting Voting Rights Above 18%?",
+     "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-signaling-lifting-091009729.html",
+     "publishedAt": "2026-11-16T07:16:14+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.0427751853054158,
+    "p50": 0.1279858716908755,
+    "p95": 0.3351548118212615,
+    "min": -0.15396303665947697,
+    "max": 0.4469137429921173,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:14+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "outlook": "Neutral",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -0%; past 12 months: +34% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +7% vs its 200-day average and -6% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Johnson Controls (JCI) Stock Is Down 5.5% Today Without Company News",
+     "sourceUrl": "https://www.gurufocus.com/news/9242431/johnson-controls-jci-stock-is-down-55-today-without-company-news",
+     "publishedAt": "2026-12-07T15:16:14+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Johnson & Johnson (JNJ) Stock Price, Trades & News | GuruFocus",
+     "sourceUrl": "https://www.gurufocus.com/stock/JNJ/summary",
+     "publishedAt": "2026-12-03T07:16:14+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "New stock trading restrictions for Congress and the president show signs of life",
+     "sourceUrl": "https://www.yahoo.com/news/politics/articles/stock-trading-restrictions-congress-president-221355088.html",
+     "publishedAt": "2026-12-03T07:16:14+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.08585704544293926,
+    "p50": 0.08536574899320004,
+    "p95": 0.5644587720164707,
+    "min": -0.13020710595441287,
+    "max": 0.7557674082585883,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:14+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "XOM",
+   "name": "Exxon Mobil",
+   "outlook": "Positive",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: +1%; past 12 months: +41% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +4% vs its 200-day average and -13% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Why is Exxon Mobil stock gaining Wednesday?",
+     "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/why-is-exxon-mobil-stock-gaining-wednesday/ar-AA28sh8K?ocid=BingNewsVerp",
+     "publishedAt": "2026-07-22T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "ExxonMobil stock gains 39% in a year: Time to take a position?",
+     "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/exxonmobil-stock-gains-39-in-a-year-time-to-take-a-position/ar-AA2iNfcj?ocid=BingNewsVerp",
+     "publishedAt": "2026-12-04T07:16:14+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Exxon Mobil Holdings (XOM) Stock Sinks As Market Gains: What You Should Know",
+     "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-stock-214502233.html",
+     "publishedAt": "2026-07-27T00:00:00+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.07230976483000207,
+    "p50": 0.3048683414725015,
+    "p95": 0.8249799425007367,
+    "min": -0.3721870299963359,
+    "max": 1.1851240958603309,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:14+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "SPY",
+   "name": "S&P 500 ETF",
+   "outlook": "Cautious",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -6%; past 12 months: +7% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "S&P 500 today: What investors need to know before the stock market opens",
+     "sourceUrl": "https://www.msn.com/en-us/news/other/s-p-500-today-what-investors-need-to-know-before-the-stock-market-opens/ar-AA2j1Jn8?ocid=BingNewsVerp",
+     "publishedAt": "2026-11-22T07:16:15+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "History shows: Since 1946, 8 of 13 S&P 500 bear markets also had recessions. Here's why the recent stock market correction might not be that bad.",
+     "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/history-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/ar-AA2iWk42?ocid=BingNewsVerp",
+     "publishedAt": "2026-12-06T07:16:15+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Stock market today: Dow, S&P 500 futures mixed after Trump calls for a 'giant' Fed rate cut \u2014 MOD, RGTI, TOL in focus",
+     "sourceUrl": "https://www.msn.com/en-us/news/other/stock-market-today-dow-s-p-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus/ar-AA2j1HS4?ocid=BingNewsVerp",
+     "publishedAt": "2026-11-21T07:16:15+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.12528521710093932,
+    "p50": 0.182502068916087,
+    "p95": 0.4046160449889973,
+    "min": -0.19732690669469255,
+    "max": 0.7750444604115636,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:15+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "QQQ",
+   "name": "Nasdaq-100 ETF",
+   "outlook": "Cautious",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -10%; past 12 months: +4% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades -6% vs its 200-day average and -15% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Recent volatility is high (41% annualised over 30 days).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Stock Market Today: Nasdaq-100 Sinks 1% as Nvidia Faces Its First Earnings Without Jensen Huang",
+     "sourceUrl": "https://247wallst.com/investing/2026/11/16/stock-market-today-nasdaq-100-sinks-1-as-nvidia-faces-its-first-earnings-without-jensen-huang/",
+     "publishedAt": "2026-11-16T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Trump calls for a 'giant' Fed rate cut \u2014 MOD, RGTI, TOL in focus (updated)",
+     "sourceUrl": "https://www.msn.com/en-in/news/other/stock-market-today-dow-s-p-500-nasdaq-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus-updated/ar-AA2j1CZE?ocid=BingNewsVerp",
+     "publishedAt": "2026-11-21T07:16:15+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "The Nasdaq-100 Is Outperforming Nvidia, Microsoft, Amazon, Meta Platforms, Alphabet, and Tesla This Year. Here's My Favorite Low-Cost ETF to Buy the Dip.",
+     "sourceUrl": "https://www.fool.com/investing/2026/11/04/the-nasdaq-100-is-outperforming-nvidia-microsoft-a/",
+     "publishedAt": "2026-11-04T00:00:00+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.2385645929161887,
+    "p50": 0.2524502721073314,
+    "p95": 0.5029636310097276,
+    "min": -0.3475838939819028,
+    "max": 0.9043423510863611,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:15+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "GLD",
+   "name": "gold",
+   "outlook": "Cautious",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -13%; past 12 months: -11% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades -13% vs its 200-day average and -30% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Gold price today: Gold falls 1.78% on November 30, 2026",
+     "sourceUrl": "https://www.msn.com/en-us/news/money/gold-price-today-on-november-30-2026/ar-AA2ixMBd?ocid=BingNewsVerp",
+     "publishedAt": "2026-12-01T07:16:16+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Gold price today: Gold rises 2.95% on December 03, 2026",
+     "sourceUrl": "https://www.msn.com/en-au/money/general/gold-price-today-gold-rises-2-95-on-december-03-2026/ar-AA2iLPG5?ocid=BingNewsVerp",
+     "publishedAt": "2026-12-04T07:16:16+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.07567356422896976,
+    "p50": 0.12734320006109612,
+    "p95": 0.5884083775183933,
+    "min": -0.15245530480633074,
+    "max": 0.9548598237884027,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:16+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "SHY",
+   "name": "short-term US Treasuries",
+   "outlook": "Neutral",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -0%; past 12 months: +1% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades +0% vs its 200-day average and -1% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
+     "sourceUrl": "https://www.miamiherald.com/news/nation-world/national/article317598733.html",
+     "publishedAt": "2026-10-13T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+     "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+     "publishedAt": "2026-10-01T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Slowdown in money-fund cash flow hits short-term Treasuries",
+     "sourceUrl": "https://www.reuters.com/business/slowdown-money-fund-cash-flow-hits-short-term-treasuries-2026-10-06/",
+     "publishedAt": "2026-10-06T00:00:00+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.03967501369797699,
+    "p50": 0.023513757626137277,
+    "p95": 0.05683740053033537,
+    "min": -0.0537058890793799,
+    "max": 0.06956487375048614,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:16+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "IEF",
+   "name": "7-10 year US Treasuries",
+   "outlook": "Cautious",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -1%; past 12 months: -3% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades -1% vs its 200-day average and -5% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Retirees weigh 10-year US treasuries at 5% yield",
+     "sourceUrl": "https://www.msn.com/en-xl/money/investment/10-year-us-treasury-yields-near-5-retirees-weigh-investment-timing/ar-AA2gnPim?ocid=BingNewsVerp",
+     "publishedAt": "2026-10-30T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "Dad Is 71 and Wants to Sell Every Stock, Put His $1.1 Million in 10-Year Treasuries Now That the Yield Is Above 5% and Live on the Interest. Is It a Crazy Idea?",
+     "sourceUrl": "https://247wallst.com/personal-finance/2026/10/18/dad-is-71-and-wants-to-sell-every-stock-put-his-1-1-million-in-10-year-treasuries-now-that-the-yield-is-above-5-and-live-on-the-interest-is-it-a-crazy-idea/",
+     "publishedAt": "2026-10-18T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "The 10-Year Treasury Yield Just Jumped Back Above 5%",
+     "sourceUrl": "https://247wallst.com/investing/2026/10/29/the-10-year-treasury-yield-just-jumped-back-above-5/",
+     "publishedAt": "2026-10-29T00:00:00+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.13587692156845688,
+    "p50": -0.017095304972267966,
+    "p95": 0.08130766822503688,
+    "min": -0.18228717258502647,
+    "max": 0.12187064774468692,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:17+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  },
+  {
+   "ticker": "TLT",
+   "name": "20+ year US Treasuries",
+   "outlook": "Cautious",
+   "reasons": [
+    {
+     "kind": "price",
+     "text": "Past 3 months: -2%; past 12 months: -5% (historical closes).",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "price",
+     "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
+     "sourceUrl": null,
+     "publishedAt": "2026-12-07"
+    },
+    {
+     "kind": "news",
+     "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+     "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+     "publishedAt": "2026-10-01T00:00:00+00:00"
+    },
+    {
+     "kind": "news",
+     "text": "T. Rowe Price Group (TROW) Keeps Bearish View On US Treasuries",
+     "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-141437699.html",
+     "publishedAt": "2026-11-17T00:00:00+00:00"
+    }
+   ],
+   "historical12m": {
+    "p5": -0.2653597325769289,
+    "p50": -0.06182774703576277,
+    "p95": 0.07878644179541117,
+    "min": -0.36207801740736567,
+    "max": 0.1829550567318068,
+    "windows": 1492
+   },
+   "asOf": "2026-12-08T07:16:17+00:00",
+   "priceAsOf": "2026-12-07",
+   "method": "rules+headline-lexicon",
+   "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
+  }
+ ]
+}

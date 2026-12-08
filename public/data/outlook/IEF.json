@@ -7,19 +7,19 @@
    "kind": "price",
    "text": "Past 3 months: -1%; past 12 months: -3% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "price",
    "text": "Trades -1% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-04"
+   "publishedAt": "2026-12-07"
   },
   {
    "kind": "news",
-   "text": "iShares 7-10 Year Treasury ETF (IEF) Declares $0.305785 Distribution",
-   "sourceUrl": "https://www.gurufocus.com/news/9233162/ishares-710-year-treasury-etf-ief-declares-0305785-distribution",
-   "publishedAt": "2026-12-02T03:01:38+00:00"
+   "text": "Retirees weigh 10-year US treasuries at 5% yield",
+   "sourceUrl": "https://www.msn.com/en-xl/money/investment/10-year-us-treasury-yields-near-5-retirees-weigh-investment-timing/ar-AA2gnPim?ocid=BingNewsVerp",
+   "publishedAt": "2026-10-30T00:00:00+00:00"
   },
   {
    "kind": "news",
@@ -29,9 +29,9 @@
   },
   {
    "kind": "news",
-   "text": "The average US 30-year mortgage rate holds steady at 7.21% - WXXV News 25",
-   "sourceUrl": "https://www.wxxv25.com/the-average-us-30-year-mortgage-rate-holds-steady-at-7-21/",
-   "publishedAt": "2026-12-04T03:01:38+00:00"
+   "text": "The 10-Year Treasury Yield Just Jumped Back Above 5%",
+   "sourceUrl": "https://247wallst.com/investing/2026/10/29/the-10-year-treasury-yield-just-jumped-back-above-5/",
+   "publishedAt": "2026-10-29T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.08130766822503688,
   "min": -0.18228717258502647,
   "max": 0.12187064774468692,
-  "windows": 1491
+  "windows": 1492
  },
- "asOf": "2026-12-05T03:01:38+00:00",
- "priceAsOf": "2026-12-04",
+ "asOf": "2026-12-08T07:16:17+00:00",
+ "priceAsOf": "2026-12-07",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
