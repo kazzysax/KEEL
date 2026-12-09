@@ -5,15 +5,15 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -2%; past 12 months: -5% (historical closes).",
+   "text": "Past 3 months: -1%; past 12 months: -5% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "price",
-   "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
+   "text": "Trades -3% vs its 200-day average and -9% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "news",
@@ -34,10 +34,10 @@
   "p95": 0.07878644179541117,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1492
+  "windows": 1493
  },
- "asOf": "2026-12-08T07:16:17+00:00",
- "priceAsOf": "2026-12-07",
+ "asOf": "2026-12-09T06:04:37+00:00",
+ "priceAsOf": "2026-12-08",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

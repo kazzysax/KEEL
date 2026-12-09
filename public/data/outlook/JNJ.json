@@ -1,37 +1,37 @@
 {
  "ticker": "JNJ",
  "name": "Johnson & Johnson",
- "outlook": "Neutral",
+ "outlook": "Positive",
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -0%; past 12 months: +34% (historical closes).",
+   "text": "Past 3 months: +0%; past 12 months: +35% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "price",
    "text": "Trades +7% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "news",
-   "text": "Johnson Controls (JCI) Stock Is Down 5.5% Today Without Company News",
-   "sourceUrl": "https://www.gurufocus.com/news/9242431/johnson-controls-jci-stock-is-down-55-today-without-company-news",
-   "publishedAt": "2026-12-07T15:16:14+00:00"
+   "text": "Johnson & Johnson stock targets faster growth through 2029",
+   "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/corporate-news/johnson-und-johnson-stock-targets-faster-growth-through-2029/70657374",
+   "publishedAt": "2026-11-23T06:04:34+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Stock Price, Trades & News | GuruFocus",
-   "sourceUrl": "https://www.gurufocus.com/stock/JNJ/summary",
-   "publishedAt": "2026-12-03T07:16:14+00:00"
+   "text": "Amgen vs. Johnson & Johnson: Which Healthcare Giant Has the Better Stock to Buy?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/amgen-vs-johnson-johnson-healthcare-163101422.html",
+   "publishedAt": "2026-10-24T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "New stock trading restrictions for Congress and the president show signs of life",
-   "sourceUrl": "https://www.yahoo.com/news/politics/articles/stock-trading-restrictions-congress-president-221355088.html",
-   "publishedAt": "2026-12-03T07:16:14+00:00"
+   "text": "Johnson & Johnson vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-vs-pfizer-healthcare-132502826.html",
+   "publishedAt": "2026-11-22T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5644587720164707,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1492
+  "windows": 1493
  },
- "asOf": "2026-12-08T07:16:14+00:00",
- "priceAsOf": "2026-12-07",
+ "asOf": "2026-12-09T06:04:35+00:00",
+ "priceAsOf": "2026-12-08",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

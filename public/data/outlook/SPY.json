@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -6%; past 12 months: +7% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +7% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "price",
-   "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
+   "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "news",
-   "text": "S&P 500 today: What investors need to know before the stock market opens",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/s-p-500-today-what-investors-need-to-know-before-the-stock-market-opens/ar-AA2j1Jn8?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-22T07:16:15+00:00"
+   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower...",
+   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/63862818/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-calls-for-lower-interest-rates-ahead-of-novembers-jobs-data-veev-ulta-docu-in-focus",
+   "publishedAt": "2026-12-04T06:04:35+00:00"
   },
   {
    "kind": "news",
-   "text": "History shows: Since 1946, 8 of 13 S&P 500 bear markets also had recessions. Here's why the recent stock market correction might not be that bad.",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/history-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/ar-AA2iWk42?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-06T07:16:15+00:00"
+   "text": "Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' F...",
+   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/63904945/stock-market-today-dow-sp-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus",
+   "publishedAt": "2026-12-07T06:04:35+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock market today: Dow, S&P 500 futures mixed after Trump calls for a 'giant' Fed rate cut \u2014 MOD, RGTI, TOL in focus",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/stock-market-today-dow-s-p-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus/ar-AA2j1HS4?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-21T07:16:15+00:00"
+   "text": "23-Hour Stock Trading: New Market Hours, Rules and Risks",
+   "sourceUrl": "https://investorplace.com/dailylive/2026/12/23-hour-stock-trading-23-5/",
+   "publishedAt": "2026-12-08T22:04:35+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.12528521710093932,
-  "p50": 0.182502068916087,
+  "p50": 0.18225267466128736,
   "p95": 0.4046160449889973,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1492
+  "windows": 1493
  },
- "asOf": "2026-12-08T07:16:15+00:00",
- "priceAsOf": "2026-12-07",
+ "asOf": "2026-12-09T06:04:35+00:00",
+ "priceAsOf": "2026-12-08",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +19%; past 12 months: +10% (historical closes).",
+   "text": "Past 3 months: +19%; past 12 months: +11% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "price",
    "text": "Trades +6% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-07"
+   "publishedAt": "2026-12-08"
   },
   {
    "kind": "news",
-   "text": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html",
-   "publishedAt": "2026-12-07T00:00:00+00:00"
+   "text": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
+   "sourceUrl": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/",
+   "publishedAt": "2026-11-30T06:04:33+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart (WMT) Forms Golden Cross, but GF Value Flags Stock as Modestly...",
-   "sourceUrl": "https://www.gurufocus.com/news/9235162/walmart-wmt-forms-golden-cross-but-gf-value-flags-stock-as-modestly-overvalued",
-   "publishedAt": "2026-12-02T07:16:13+00:00"
+   "text": "Why Walmart (WMT) is a top growth stock for the long term",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/why-walmart-wmt-is-a-top-growth-stock-for-the-long-term/ar-AA2j75Te?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-23T06:04:33+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart CEO Doug McMillon Announces Surprise Retirement",
-   "sourceUrl": "https://www.post-journal.com/news/business/2025/11/walmart-ceo-doug-mcmillon-announces-surprise-retirement/",
-   "publishedAt": "2026-12-04T07:16:13+00:00"
+   "text": "Walmart Stock (WMT) Checks Out Higher After Launching New Real Time Payment Service with Fiserv (FISV)",
+   "sourceUrl": "https://www.tipranks.com/news/walmart-stock-wmt-checks-out-higher-after-launching-new-real-time-payment-service-with-fiserv-fisv",
+   "publishedAt": "2026-11-27T06:04:33+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.0657683491818879,
-  "p50": 0.2003061165820419,
+  "p50": 0.19943713096160298,
   "p95": 0.643458915432273,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1492
+  "windows": 1493
  },
- "asOf": "2026-12-08T07:16:13+00:00",
- "priceAsOf": "2026-12-07",
+ "asOf": "2026-12-09T06:04:34+00:00",
+ "priceAsOf": "2026-12-08",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
