@@ -7,43 +7,43 @@
    "kind": "price",
    "text": "Past 3 months: +20%; past 12 months: +22% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-08"
+   "publishedAt": "2026-12-09"
   },
   {
    "kind": "price",
    "text": "Trades +10% vs its 200-day average and -3% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-08"
+   "publishedAt": "2026-12-09"
   },
   {
    "kind": "news",
-   "text": "Ignore the Headline Number: Costco's Comp Sales Improved Where It Counts",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/ignore-headline-number-costcos-comp-170000994.html",
-   "publishedAt": "2026-12-07T06:04:34+00:00"
+   "text": "Ahead of Costco Earnings, Here\u2019s What Barchart Options Data Says Could Come Next for COST Stock",
+   "sourceUrl": "https://finance.yahoo.com/markets/options/articles/ahead-costco-earnings-barchart-options-161233840.html",
+   "publishedAt": "2026-11-26T09:56:10+00:00"
   },
   {
    "kind": "news",
-   "text": "Costco Q1 preview: Top line known, membership fees and margins in focus",
-   "sourceUrl": "https://www.msn.com/en-us/money/economy/costco-q1-preview-top-line-known-membership-fees-and-margins-in-focus/ar-AA2j35bB?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-08T06:04:34+00:00"
+   "text": "Costco (COST) Stock Sees Modest Fair Value Lift After Strong Q3 Sales Update",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-sees-modest-021016083.html",
+   "publishedAt": "2026-12-01T09:56:10+00:00"
   },
   {
    "kind": "news",
-   "text": "Costco's Earnings And What I Am Doing With The Special Dividend (Rating Downgrade)",
-   "sourceUrl": "https://seekingalpha.com/article/4975119-costcos-earnings-and-what-i-am-doing-with-the-special-dividend-rating-downgrade",
-   "publishedAt": "2026-12-07T06:04:34+00:00"
+   "text": "The Microsoft outage just gave Costco stock a major boost. Here\u2019s why COST bulls are excited.",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/the-microsoft-outage-just-gave-costco-stock-a-major-boost-here-s-why-cost-bulls-are-excited/ar-AA2iZlQM?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-07T09:56:10+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.08430635289771304,
-  "p50": 0.21073081662037652,
+  "p50": 0.21225250389352168,
   "p95": 0.6611386612540642,
   "min": -0.1967779267526213,
   "max": 0.7517844965197293,
-  "windows": 1493
+  "windows": 1494
  },
- "asOf": "2026-12-09T06:04:34+00:00",
- "priceAsOf": "2026-12-08",
+ "asOf": "2026-12-10T09:56:10+00:00",
+ "priceAsOf": "2026-12-09",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

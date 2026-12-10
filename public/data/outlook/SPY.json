@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +7% (historical closes).",
+   "text": "Past 3 months: -4%; past 12 months: +7% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-08"
+   "publishedAt": "2026-12-09"
   },
   {
    "kind": "price",
    "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-08"
+   "publishedAt": "2026-12-09"
   },
   {
    "kind": "news",
-   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower...",
-   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/63862818/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-calls-for-lower-interest-rates-ahead-of-novembers-jobs-data-veev-ulta-docu-in-focus",
-   "publishedAt": "2026-12-04T06:04:35+00:00"
+   "text": "Is Invesco S&P 500 Equal Weight ETF (RSP) a strong ETF right now?",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/is-invesco-s-p-500-equal-weight-etf-rsp-a-strong-etf-right-now/ar-AA2j6nwQ?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-09T09:56:12+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' F...",
-   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/63904945/stock-market-today-dow-sp-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus",
-   "publishedAt": "2026-12-07T06:04:35+00:00"
+   "text": "S&P 500 ETFs having an average year: Risk-on or defensive in 1H27?",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/s-p-500-etfs-having-an-average-year-risk-on-or-defensive-in-1h27/ar-AA2jcy65?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-21T09:56:12+00:00"
   },
   {
    "kind": "news",
-   "text": "23-Hour Stock Trading: New Market Hours, Rules and Risks",
-   "sourceUrl": "https://investorplace.com/dailylive/2026/12/23-hour-stock-trading-23-5/",
-   "publishedAt": "2026-12-08T22:04:35+00:00"
+   "text": "Stock market today: Dow, S&P 500, Nasdaq 100 futures decline ahead of Fed rate decision \u2014 MOD, SNPS, CASY in focus (updated)",
+   "sourceUrl": "https://www.msn.com/en-in/news/other/stock-market-today-dow-s-p-500-nasdaq-100-futures-decline-ahead-of-fed-rate-decision-mod-snps-casy-in-focus-updated/ar-AA2jbZFT?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-20T09:56:12+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.4046160449889973,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1493
+  "windows": 1494
  },
- "asOf": "2026-12-09T06:04:35+00:00",
- "priceAsOf": "2026-12-08",
+ "asOf": "2026-12-10T09:56:12+00:00",
+ "priceAsOf": "2026-12-09",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

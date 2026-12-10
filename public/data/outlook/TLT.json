@@ -5,15 +5,21 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -1%; past 12 months: -5% (historical closes).",
+   "text": "Past 3 months: +1%; past 12 months: -4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-08"
+   "publishedAt": "2026-12-09"
   },
   {
    "kind": "price",
-   "text": "Trades -3% vs its 200-day average and -9% from its 52-week high.",
+   "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-08"
+   "publishedAt": "2026-12-09"
+  },
+  {
+   "kind": "news",
+   "text": "Retirees weigh 10-year US treasuries at 5% yield",
+   "sourceUrl": "https://www.msn.com/en-xl/money/economy/retirees-weigh-10-year-us-treasuries-at-5-yield/ar-AA2gnPim?ocid=BingNewsVerp",
+   "publishedAt": "2026-10-30T00:00:00+00:00"
   },
   {
    "kind": "news",
@@ -30,14 +36,14 @@
  ],
  "historical12m": {
   "p5": -0.2653597325769289,
-  "p50": -0.06182774703576277,
+  "p50": -0.06178598302293048,
   "p95": 0.07878644179541117,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1493
+  "windows": 1494
  },
- "asOf": "2026-12-09T06:04:37+00:00",
- "priceAsOf": "2026-12-08",
+ "asOf": "2026-12-10T09:56:15+00:00",
+ "priceAsOf": "2026-12-09",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
