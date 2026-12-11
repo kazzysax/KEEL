@@ -7,31 +7,31 @@
    "kind": "price",
    "text": "Past 3 months: +1%; past 12 months: -4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "price",
-   "text": "Trades -2% vs its 200-day average and -8% from its 52-week high.",
+   "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "news",
-   "text": "Retirees weigh 10-year US treasuries at 5% yield",
-   "sourceUrl": "https://www.msn.com/en-xl/money/economy/retirees-weigh-10-year-us-treasuries-at-5-yield/ar-AA2gnPim?ocid=BingNewsVerp",
-   "publishedAt": "2026-10-30T00:00:00+00:00"
+   "text": "US 10-Year Treasury Yield Flashes Bullish Pattern Ahead of Fed Decision and...",
+   "sourceUrl": "https://www.benzinga.com/markets/bonds/26/12/63902180/us-10-year-treasury-yield-flashes-bullish-pattern-ahead-of-fed-decision-and-inflation-data",
+   "publishedAt": "2026-12-06T11:06:45+00:00"
   },
   {
    "kind": "news",
-   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
-   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
-   "publishedAt": "2026-10-01T00:00:00+00:00"
+   "text": "US CPI Falls In November As Gas Prices Tumble \u2014 Bullard Says Decision On January...",
+   "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
+   "publishedAt": "2026-12-10T15:06:45+00:00"
   },
   {
    "kind": "news",
-   "text": "T. Rowe Price Group (TROW) Keeps Bearish View On US Treasuries",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-141437699.html",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
+   "text": "Top 5 Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/top-5-exchange-brokerage-financial-020339880.html",
+   "publishedAt": "2026-12-11T02:06:45+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.07878644179541117,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1494
+  "windows": 1495
  },
- "asOf": "2026-12-10T09:56:15+00:00",
- "priceAsOf": "2026-12-09",
+ "asOf": "2026-12-11T11:06:45+00:00",
+ "priceAsOf": "2026-12-10",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

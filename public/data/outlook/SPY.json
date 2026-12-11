@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -4%; past 12 months: +7% (historical closes).",
+   "text": "Past 3 months: -8%; past 12 months: +4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "price",
-   "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
+   "text": "Trades -4% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "news",
-   "text": "Is Invesco S&P 500 Equal Weight ETF (RSP) a strong ETF right now?",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/is-invesco-s-p-500-equal-weight-etf-rsp-a-strong-etf-right-now/ar-AA2j6nwQ?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-09T09:56:12+00:00"
+   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails \u2018Fa...",
+   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus",
+   "publishedAt": "2026-12-11T10:14:43+00:00"
   },
   {
    "kind": "news",
-   "text": "S&P 500 ETFs having an average year: Risk-on or defensive in 1H27?",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/s-p-500-etfs-having-an-average-year-risk-on-or-defensive-in-1h27/ar-AA2jcy65?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-21T09:56:12+00:00"
+   "text": "NEOS S&P 500 High Income ETF Overview (SPYI) | Barron's",
+   "sourceUrl": "https://www.barrons.com/market-data/funds/spyi",
+   "publishedAt": "2026-12-10T11:06:43+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock market today: Dow, S&P 500, Nasdaq 100 futures decline ahead of Fed rate decision \u2014 MOD, SNPS, CASY in focus (updated)",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/stock-market-today-dow-s-p-500-nasdaq-100-futures-decline-ahead-of-fed-rate-decision-mod-snps-casy-in-focus-updated/ar-AA2jbZFT?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-20T09:56:12+00:00"
+   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of Fed Rate Decision \u2014...",
+   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/63983966/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-fed-rate-decision-mod-snps-casy-in-focus",
+   "publishedAt": "2026-12-09T11:06:43+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.12528521710093932,
-  "p50": 0.18225267466128736,
+  "p50": 0.18209737462513664,
   "p95": 0.4046160449889973,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1494
+  "windows": 1495
  },
- "asOf": "2026-12-10T09:56:12+00:00",
- "priceAsOf": "2026-12-09",
+ "asOf": "2026-12-11T11:06:43+00:00",
+ "priceAsOf": "2026-12-10",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -7,43 +7,43 @@
    "kind": "price",
    "text": "Past 3 months: +0%; past 12 months: +1% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "price",
-   "text": "Trades +0% vs its 200-day average and -1% from its 52-week high.",
+   "text": "Trades +0% vs its 200-day average and -0% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
+  },
+  {
+   "kind": "news",
+   "text": "Vanguard Short-Term Treasury ETF (VGSH) Stock Price, Quote, News & History |...",
+   "sourceUrl": "https://www.benzinga.com/quote/VGSH",
+   "publishedAt": "2026-12-07T11:06:44+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Ondo US Dollar Yield (USDY) price index, charts and market cap | Cointelegraph",
+   "sourceUrl": "https://cointelegraph.com/price-indexes/ondo-us-dollar-yield",
+   "publishedAt": "2026-12-11T00:06:44+00:00"
   },
   {
    "kind": "news",
    "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
    "sourceUrl": "https://www.miamiherald.com/news/nation-world/national/article317598733.html",
    "publishedAt": "2026-10-13T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
-   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
-   "publishedAt": "2026-10-01T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Vanguard Short-Term Treasury ETF (VGSH) Stock Price, Quote, News & History |...",
-   "sourceUrl": "https://www.benzinga.com/quote/VGSH",
-   "publishedAt": "2026-12-07T09:56:14+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.03967501369797699,
-  "p50": 0.0233720878541821,
+  "p50": 0.02331275278734868,
   "p95": 0.05683740053033537,
   "min": -0.0537058890793799,
   "max": 0.06956487375048614,
-  "windows": 1494
+  "windows": 1495
  },
- "asOf": "2026-12-10T09:56:14+00:00",
- "priceAsOf": "2026-12-09",
+ "asOf": "2026-12-11T11:06:44+00:00",
+ "priceAsOf": "2026-12-10",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

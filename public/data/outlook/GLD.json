@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -11%; past 12 months: -8% (historical closes).",
+   "text": "Past 3 months: -15%; past 12 months: -13% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "price",
-   "text": "Trades -11% vs its 200-day average and -29% from its 52-week high.",
+   "text": "Trades -15% vs its 200-day average and -32% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "news",
-   "text": "Gold Price Today on December 09, 2026",
-   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-09-110913875.html",
-   "publishedAt": "2026-12-09T10:56:13+00:00"
+   "text": "Gold price today on December 10, 2026",
+   "sourceUrl": "https://www.msn.com/en-us/money/investment/gold-price-today-on-december-10-2026/ar-AA2jgLgW?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-21T11:06:43+00:00"
   },
   {
    "kind": "news",
-   "text": "Osisko Gold Group (OGG) Stock Price, Quote, News & History | Benzinga",
-   "sourceUrl": "https://www.benzinga.com/quote/OGG",
-   "publishedAt": "2026-12-08T09:56:13+00:00"
+   "text": "Gold price today, Tuesday, November 17, 2026: Gold opens at lowest price since September 29, 2025",
+   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-november-17-2026-gold-opens-at-lowest-price-since-september-29-2025-121421264.html",
+   "publishedAt": "2026-11-17T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Kinross Gold Corp (KGC) Stock Price, Trades & News | GuruFocus",
-   "sourceUrl": "https://www.gurufocus.com/stock/KGC/summary",
-   "publishedAt": "2026-12-09T09:56:13+00:00"
+   "text": "Gold prices today, Monday, December 7, 2026: Gold prices rose following a weak November jobs report",
+   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-7-2026-gold-prices-rose-following-a-weak-november-jobs-report-123627313.html",
+   "publishedAt": "2026-12-08T11:06:43+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07581947577867232,
-  "p50": 0.12719194806009537,
+  "p5": -0.07585974966982612,
+  "p50": 0.12668037623035389,
   "p95": 0.5884083775183933,
   "min": -0.15245530480633074,
   "max": 0.9548598237884027,
-  "windows": 1494
+  "windows": 1495
  },
- "asOf": "2026-12-10T09:56:13+00:00",
- "priceAsOf": "2026-12-09",
+ "asOf": "2026-12-11T11:06:43+00:00",
+ "priceAsOf": "2026-12-10",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

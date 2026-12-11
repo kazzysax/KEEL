@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +10%; past 12 months: +39% (historical closes).",
+   "text": "Past 3 months: +8%; past 12 months: +38% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "price",
-   "text": "Trades +14% vs its 200-day average and -3% from its 52-week high.",
+   "text": "Trades +13% vs its 200-day average and -4% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "news",
-   "text": "Coca-Cola Europacific (CCEP) Stock Price, Quote, News & History | Benzinga",
-   "sourceUrl": "https://www.benzinga.com/quote/CCEP",
-   "publishedAt": "2026-12-04T09:56:10+00:00"
+   "text": "Coca-Cola rises 8.8% in 3 months: Should investors buy or hold now?",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/coca-cola-rises-8-8-in-3-months-should-investors-buy-or-hold-now/ar-AA2jiegm?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-21T11:06:42+00:00"
   },
   {
    "kind": "news",
-   "text": "Coca-Cola Co (NYSE:KO) Stock News, Headlines & Updates | GuruFocus",
-   "sourceUrl": "https://www.gurufocus.com/stock/KO/article",
-   "publishedAt": "2026-12-07T09:56:10+00:00"
+   "text": "What Will Decide Coca-Cola Stock Over The Next Six Months?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/decide-coca-cola-stock-over-172835292.html",
+   "publishedAt": "2026-11-03T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Michael Burry Just Announced He Is Betting Against Blue-Chip Coca-Cola Stock. He...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-just-announced-betting-181831344.html",
-   "publishedAt": "2026-12-03T09:56:10+00:00"
+   "text": "Coca-Cola: The Next Big Catalyst Is Not Earnings",
+   "sourceUrl": "https://seekingalpha.com/article/4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold",
+   "publishedAt": "2026-12-10T11:06:42+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.0427751853054158,
   "p50": 0.12835393720119637,
-  "p95": 0.3368694436378512,
+  "p95": 0.3369986294188816,
   "min": -0.15396303665947697,
   "max": 0.4469137429921173,
-  "windows": 1494
+  "windows": 1495
  },
- "asOf": "2026-12-10T09:56:10+00:00",
- "priceAsOf": "2026-12-09",
+ "asOf": "2026-12-11T11:06:42+00:00",
+ "priceAsOf": "2026-12-10",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

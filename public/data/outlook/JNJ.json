@@ -1,37 +1,37 @@
 {
  "ticker": "JNJ",
  "name": "Johnson & Johnson",
- "outlook": "Positive",
+ "outlook": "Neutral",
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +0%; past 12 months: +34% (historical closes).",
+   "text": "Past 3 months: -3%; past 12 months: +31% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "price",
-   "text": "Trades +6% vs its 200-day average and -7% from its 52-week high.",
+   "text": "Trades +2% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-09"
+   "publishedAt": "2026-12-10"
   },
   {
    "kind": "news",
-   "text": "Why Is Johnson & Johnson (JNJ) Stock Down Today?",
-   "sourceUrl": "https://coincentral.com/why-is-johnson-johnson-jnj-stock-down-today/",
-   "publishedAt": "2026-12-09T09:56:11+00:00"
+   "text": "Can Johnson & Johnson (JNJ) Keep Up With Its Cash Flow Story?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-keep-cash-210952672.html",
+   "publishedAt": "2026-12-09T11:06:42+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson stock targets faster growth through 2029",
-   "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/corporate-news/johnson-und-johnson-stock-targets-faster-growth-through-2029/70657374",
-   "publishedAt": "2026-12-09T09:56:11+00:00"
+   "text": "3 Reasons Johnson & Johnson Is Still a Buy With Its Stock Near a Record High",
+   "sourceUrl": "https://www.fool.com/investing/2026/09/30/3-reasons-johnson-johnson-is-still-a-buy-with-its/",
+   "publishedAt": "2026-09-30T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Amgen vs. Johnson & Johnson: Which Healthcare Giant Has the Better Stock to Buy?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/amgen-vs-johnson-johnson-healthcare-163101422.html",
-   "publishedAt": "2026-10-24T00:00:00+00:00"
+   "text": "Here is What to Know Beyond Why Johnson & Johnson (JNJ) is a Trending Stock",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-johnson-johnson-130006936.html",
+   "publishedAt": "2026-11-17T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5644587720164707,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1494
+  "windows": 1495
  },
- "asOf": "2026-12-10T09:56:11+00:00",
- "priceAsOf": "2026-12-09",
+ "asOf": "2026-12-11T11:06:42+00:00",
+ "priceAsOf": "2026-12-10",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
