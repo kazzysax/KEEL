@@ -5,39 +5,39 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -11%; past 12 months: +2% (historical closes).",
+   "text": "Past 3 months: -10%; past 12 months: +3% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
-   "text": "Trades -8% vs its 200-day average and -17% from its 52-week high.",
+   "text": "Trades -7% vs its 200-day average and -16% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
    "text": "Recent volatility is high (42% annualised over 30 days).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "news",
-   "text": "Direxion NASDAQ-100 Equal Weighted (QQQE) Adds IDEXX and Walmart on Nov. 25",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/direxion-nasdaq-100-equal-weighted-110509309.html",
-   "publishedAt": "2026-11-27T00:00:00+00:00"
+   "text": "Goldman Sachs Nasdaq-100 Premium Income ETF (GPIQ) Stock Price, Quote, News &...",
+   "sourceUrl": "https://www.benzinga.com/quote/GPIQ",
+   "publishedAt": "2026-12-07T11:27:47+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock market today: Dow, S&P 500, Nasdaq 100 futures decline ahead of Fed rate decision \u2014 MOD, SNPS, CASY in focus (updated)",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/stock-market-today-dow-s-p-500-nasdaq-100-futures-decline-ahead-of-fed-rate-decision-mod-snps-casy-in-focus-updated/ar-AA2jbxvA?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-10T11:06:43+00:00"
+   "text": "State Street SPDR Portfolio Nasdaq 100 ETF (QNDX) Stock Price, Quote, News &...",
+   "sourceUrl": "https://www.benzinga.com/quote/QNDX",
+   "publishedAt": "2026-12-10T11:27:47+00:00"
   },
   {
    "kind": "news",
-   "text": "How to Invest in NEOS Nasdaq-100 High Income ETF (QQQI)",
-   "sourceUrl": "https://www.fool.com/investing/how-to-invest/etfs/how-to-invest-in-qqqi-etf/",
-   "publishedAt": "2026-10-19T00:00:00+00:00"
+   "text": "Invesco NASDAQ 100 ETF (QQQM) Stock Price, Quote, News & History | Benzinga",
+   "sourceUrl": "https://www.benzinga.com/quote/QQQM",
+   "publishedAt": "2026-12-07T11:27:47+00:00"
   }
  ],
  "historical12m": {
@@ -46,10 +46,10 @@
   "p95": 0.5029636310097276,
   "min": -0.3475838939819028,
   "max": 0.9043423510863611,
-  "windows": 1495
+  "windows": 1496
  },
- "asOf": "2026-12-11T11:06:43+00:00",
- "priceAsOf": "2026-12-10",
+ "asOf": "2026-12-12T11:27:47+00:00",
+ "priceAsOf": "2026-12-11",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

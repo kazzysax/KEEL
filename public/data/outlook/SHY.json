@@ -7,31 +7,31 @@
    "kind": "price",
    "text": "Past 3 months: +0%; past 12 months: +1% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
    "text": "Trades +0% vs its 200-day average and -0% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "news",
    "text": "Vanguard Short-Term Treasury ETF (VGSH) Stock Price, Quote, News & History |...",
    "sourceUrl": "https://www.benzinga.com/quote/VGSH",
-   "publishedAt": "2026-12-07T11:06:44+00:00"
+   "publishedAt": "2026-12-07T11:27:48+00:00"
   },
   {
    "kind": "news",
    "text": "Ondo US Dollar Yield (USDY) price index, charts and market cap | Cointelegraph",
    "sourceUrl": "https://cointelegraph.com/price-indexes/ondo-us-dollar-yield",
-   "publishedAt": "2026-12-11T00:06:44+00:00"
+   "publishedAt": "2026-12-11T11:27:48+00:00"
   },
   {
    "kind": "news",
-   "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
-   "sourceUrl": "https://www.miamiherald.com/news/nation-world/national/article317598733.html",
-   "publishedAt": "2026-10-13T00:00:00+00:00"
+   "text": "Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html",
+   "publishedAt": "2026-12-11T13:27:48+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.05683740053033537,
   "min": -0.0537058890793799,
   "max": 0.06956487375048614,
-  "windows": 1495
+  "windows": 1496
  },
- "asOf": "2026-12-11T11:06:44+00:00",
- "priceAsOf": "2026-12-10",
+ "asOf": "2026-12-12T11:27:48+00:00",
+ "priceAsOf": "2026-12-11",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

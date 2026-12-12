@@ -1,49 +1,49 @@
 {
  "ticker": "JNJ",
  "name": "Johnson & Johnson",
- "outlook": "Neutral",
+ "outlook": "Positive",
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -3%; past 12 months: +31% (historical closes).",
+   "text": "Past 3 months: -3%; past 12 months: +27% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
-   "text": "Trades +2% vs its 200-day average and -10% from its 52-week high.",
+   "text": "Trades +3% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "news",
    "text": "Can Johnson & Johnson (JNJ) Keep Up With Its Cash Flow Story?",
    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-keep-cash-210952672.html",
-   "publishedAt": "2026-12-09T11:06:42+00:00"
+   "publishedAt": "2026-12-09T11:27:41+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Johnson & Johnson Sees a Path to Double-Digit Growth by 2030. Is the Dividend King a Buy?",
+   "sourceUrl": "https://www.fool.com/investing/2026/11/11/johnson-johnson-sees-a-path-to-double-digit-growth/",
+   "publishedAt": "2026-11-11T00:00:00+00:00"
   },
   {
    "kind": "news",
    "text": "3 Reasons Johnson & Johnson Is Still a Buy With Its Stock Near a Record High",
    "sourceUrl": "https://www.fool.com/investing/2026/09/30/3-reasons-johnson-johnson-is-still-a-buy-with-its/",
    "publishedAt": "2026-09-30T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Here is What to Know Beyond Why Johnson & Johnson (JNJ) is a Trending Stock",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-johnson-johnson-130006936.html",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.08585704544293926,
-  "p50": 0.08556319705092807,
+  "p50": 0.08563849029554627,
   "p95": 0.5644587720164707,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1495
+  "windows": 1496
  },
- "asOf": "2026-12-11T11:06:42+00:00",
- "priceAsOf": "2026-12-10",
+ "asOf": "2026-12-12T11:27:41+00:00",
+ "priceAsOf": "2026-12-11",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

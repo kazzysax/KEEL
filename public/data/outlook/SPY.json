@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -8%; past 12 months: +4% (historical closes).",
+   "text": "Past 3 months: -7%; past 12 months: +4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
    "text": "Trades -4% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
-  },
-  {
-   "kind": "news",
-   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails \u2018Fa...",
-   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus",
-   "publishedAt": "2026-12-11T10:14:43+00:00"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "news",
    "text": "NEOS S&P 500 High Income ETF Overview (SPYI) | Barron's",
    "sourceUrl": "https://www.barrons.com/market-data/funds/spyi",
-   "publishedAt": "2026-12-10T11:06:43+00:00"
+   "publishedAt": "2026-12-10T11:27:42+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of Fed Rate Decision \u2014...",
-   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/63983966/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-fed-rate-decision-mod-snps-casy-in-focus",
-   "publishedAt": "2026-12-09T11:06:43+00:00"
+   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails \u2018Fa...",
+   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus",
+   "publishedAt": "2026-12-11T11:27:42+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Skydance Stock Was the S&P 500\u2019s Best on a Brutal Day, and an Insider Is Buying",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/skydance-stock-p-500-best-190816287.html",
+   "publishedAt": "2026-12-11T19:27:42+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.4046160449889973,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1495
+  "windows": 1496
  },
- "asOf": "2026-12-11T11:06:43+00:00",
- "priceAsOf": "2026-12-10",
+ "asOf": "2026-12-12T11:27:47+00:00",
+ "priceAsOf": "2026-12-11",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

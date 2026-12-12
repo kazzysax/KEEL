@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +18%; past 12 months: +21% (historical closes).",
+   "text": "Past 3 months: +14%; past 12 months: +20% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
-   "text": "Trades +8% vs its 200-day average and -4% from its 52-week high.",
+   "text": "Trades +7% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "news",
-   "text": "Costco just handed shareholders five years of dividends in one $30 check. At 52x earnings, even a $1,200 bull pulled it from top picks.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/costco-just-handed-shareholders-five-years-of-dividends-in-one-30-check-at-52x-earnings-even-a-1200-bull-pulled-it-from-top-picks/ar-AA2ji9uD?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-23T11:06:42+00:00"
+   "text": "Costco Stock Outlook: 3 Analysts Weigh In After Strong Q1 Earnings - Costco...",
+   "sourceUrl": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64083479/costco-stock-outlook-3-analysts-weigh-in-after-strong-q1-earnings",
+   "publishedAt": "2026-12-11T16:27:40+00:00"
   },
   {
    "kind": "news",
-   "text": "COST stock edges up overnight: Costco plans to use $305M Q1 tariff refund to lower prices",
-   "sourceUrl": "https://www.msn.com/en-us/money/economy/cost-stock-edges-up-overnight-costco-plans-to-use-305m-q1-tariff-refund-to-lower-prices/ar-AA2jjlUa?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-04T11:06:42+00:00"
+   "text": "Costco's Profit Jumped 26%, and Wall Street Shrugged. Here's Why. | The Motley...",
+   "sourceUrl": "https://www.fool.com/investing/2026/12/11/costco-s-profit-jumped-26-and-wall-street-shrugged-here-s-why/",
+   "publishedAt": "2026-12-11T16:27:40+00:00"
   },
   {
    "kind": "news",
-   "text": "Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/costco-earnings-beat-expectations-boosted-by-gas-sales-and-customers-stocking-up-on-emergency-provisions/ar-AA2jj2xo?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-29T11:06:42+00:00"
+   "text": "COST Stock Edges Up Overnight: Costco Plans To Use $305M Q1 Tariff Refund To...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/cost-stock-edges-overnight-costco-031305741.html",
+   "publishedAt": "2026-12-11T11:27:40+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.6611386612540642,
   "min": -0.1967779267526213,
   "max": 0.7517844965197293,
-  "windows": 1495
+  "windows": 1496
  },
- "asOf": "2026-12-11T11:06:42+00:00",
- "priceAsOf": "2026-12-10",
+ "asOf": "2026-12-12T11:27:40+00:00",
+ "priceAsOf": "2026-12-11",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

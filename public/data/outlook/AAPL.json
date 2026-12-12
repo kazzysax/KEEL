@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +3%; past 12 months: +24% (historical closes).",
+   "text": "Past 3 months: +2%; past 12 months: +22% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
   },
   {
    "kind": "price",
-   "text": "Trades +11% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades +10% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-10"
+   "publishedAt": "2026-12-11"
+  },
+  {
+   "kind": "news",
+   "text": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/31-of-berkshires-portfolio-is-invested-in-apple-and-alphabet-heres-the-better-buy-for-2027/ar-AA2jmCFg?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-25T11:27:36+00:00"
   },
   {
    "kind": "news",
    "text": "Is Apple stock still a buy after its 32% run?",
    "sourceUrl": "https://www.msn.com/en-us/money/general/is-apple-stock-still-a-buy-after-its-32-run/ar-AA2iy1BF?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-01T11:06:40+00:00"
+   "publishedAt": "2026-12-01T11:27:36+00:00"
   },
   {
    "kind": "news",
-   "text": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/",
-   "publishedAt": "2026-12-10T11:06:40+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Elon Musk's brother cashed out his last $375,000 in Apple stock for Tesla while the bank threatened to take both houses",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/elon-musk-s-brother-cashed-out-his-last-375-000-in-apple-stock-for-tesla-while-the-bank-threatened-to-take-both-houses/ar-AA2j4fPv?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-08T11:06:40+00:00"
+   "text": "Apple stock holds tight in buy zone during holiday shopping season",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/apple-stock-holds-tight-in-buy-zone-during-holiday-shopping-season/ar-AA2j7gT1?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-09T11:27:36+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.6768451882383497,
   "min": -0.3017231649837372,
   "max": 1.2015402862477123,
-  "windows": 1495
+  "windows": 1496
  },
- "asOf": "2026-12-11T11:06:40+00:00",
- "priceAsOf": "2026-12-10",
+ "asOf": "2026-12-12T11:27:36+00:00",
+ "priceAsOf": "2026-12-11",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
