@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +14%; past 12 months: +11% (historical closes).",
+   "text": "Past 3 months: +14%; past 12 months: +5% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "price",
-   "text": "Trades +5% vs its 200-day average and -7% from its 52-week high.",
+   "text": "Trades +3% vs its 200-day average and -9% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "news",
-   "text": "Walmart: Flight To Madness",
-   "sourceUrl": "https://seekingalpha.com/article/4975800-walmart-flight-to-madness",
-   "publishedAt": "2026-12-09T11:27:40+00:00"
+   "text": "Walmart (WMT) Stock May Be Fully Valued After Earnings News",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-may-fully-010939760.html",
+   "publishedAt": "2026-11-22T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html",
-   "publishedAt": "2026-12-07T11:27:40+00:00"
+   "text": "How to Buy Walmart Stock (WMT) in 2026",
+   "sourceUrl": "https://www.fool.com/investing/how-to-invest/stocks/how-to-invest-in-walmart-stock/",
+   "publishedAt": "2026-11-11T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Why Walmart (WMT) is a top growth stock for the long term",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/why-walmart-wmt-is-a-top-growth-stock-for-the-long-term/ar-AA2j75Te?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-09T11:27:40+00:00"
+   "text": "Should You Buy Walmart Stock Before Nov. 19? History Has a Clear Answer.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/should-you-buy-walmart-stock-before-nov-19-history-has-a-clear-answer/ar-AA2hJ3RU?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-18T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.0657683491818879,
-  "p50": 0.198731580189194,
+  "p50": 0.198582988195106,
   "p95": 0.643458915432273,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1496
+  "windows": 1498
  },
- "asOf": "2026-12-12T11:27:40+00:00",
- "priceAsOf": "2026-12-11",
+ "asOf": "2026-12-15T15:39:31+00:00",
+ "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

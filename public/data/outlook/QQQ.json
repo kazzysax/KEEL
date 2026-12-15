@@ -7,49 +7,49 @@
    "kind": "price",
    "text": "Past 3 months: -10%; past 12 months: +3% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "price",
-   "text": "Trades -7% vs its 200-day average and -16% from its 52-week high.",
+   "text": "Trades -8% vs its 200-day average and -17% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "price",
-   "text": "Recent volatility is high (42% annualised over 30 days).",
+   "text": "Recent volatility is high (41% annualised over 30 days).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "news",
-   "text": "Goldman Sachs Nasdaq-100 Premium Income ETF (GPIQ) Stock Price, Quote, News &...",
-   "sourceUrl": "https://www.benzinga.com/quote/GPIQ",
-   "publishedAt": "2026-12-07T11:27:47+00:00"
+   "text": "iShares Nasdaq 100 ETF (IQQ) Stock Price, Quote, News & History | Benzinga",
+   "sourceUrl": "https://www.benzinga.com/quote/IQQ",
+   "publishedAt": "2026-12-09T15:39:34+00:00"
   },
   {
    "kind": "news",
    "text": "State Street SPDR Portfolio Nasdaq 100 ETF (QNDX) Stock Price, Quote, News &...",
    "sourceUrl": "https://www.benzinga.com/quote/QNDX",
-   "publishedAt": "2026-12-10T11:27:47+00:00"
+   "publishedAt": "2026-12-09T15:39:34+00:00"
   },
   {
    "kind": "news",
-   "text": "Invesco NASDAQ 100 ETF (QQQM) Stock Price, Quote, News & History | Benzinga",
-   "sourceUrl": "https://www.benzinga.com/quote/QQQM",
-   "publishedAt": "2026-12-07T11:27:47+00:00"
+   "text": "ProShares Nasdaq-100 Autocallable Income ETF (ACQQ) Stock Price, Quote, News &...",
+   "sourceUrl": "https://www.benzinga.com/quote/ACQQ",
+   "publishedAt": "2026-12-09T15:39:34+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.2385645929161887,
-  "p50": 0.25210764337876457,
+  "p50": 0.25170160914490625,
   "p95": 0.5029636310097276,
   "min": -0.3475838939819028,
   "max": 0.9043423510863611,
-  "windows": 1496
+  "windows": 1498
  },
- "asOf": "2026-12-12T11:27:47+00:00",
- "priceAsOf": "2026-12-11",
+ "asOf": "2026-12-15T15:39:34+00:00",
+ "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

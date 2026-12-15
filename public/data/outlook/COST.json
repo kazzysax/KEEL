@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +14%; past 12 months: +20% (historical closes).",
+   "text": "Past 3 months: +15%; past 12 months: +17% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "price",
-   "text": "Trades +7% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades +4% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-11"
+   "publishedAt": "2026-12-15"
   },
   {
    "kind": "news",
-   "text": "Costco Stock Outlook: 3 Analysts Weigh In After Strong Q1 Earnings - Costco...",
-   "sourceUrl": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64083479/costco-stock-outlook-3-analysts-weigh-in-after-strong-q1-earnings",
-   "publishedAt": "2026-12-11T16:27:40+00:00"
+   "text": "Costco's $30 Dividend Is Paid\u2014Now Investors May Get a Better Entry Point",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costcos-30-dividend-paid-now-155500495.html",
+   "publishedAt": "2026-12-12T15:39:32+00:00"
   },
   {
    "kind": "news",
-   "text": "Costco's Profit Jumped 26%, and Wall Street Shrugged. Here's Why. | The Motley...",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/11/costco-s-profit-jumped-26-and-wall-street-shrugged-here-s-why/",
-   "publishedAt": "2026-12-11T16:27:40+00:00"
+   "text": "Costco CEO reveals a surprising twist in its latest sales growth",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-ceo-reveals-surprising-twist-170300946.html",
+   "publishedAt": "2026-12-12T15:39:32+00:00"
   },
   {
    "kind": "news",
-   "text": "COST Stock Edges Up Overnight: Costco Plans To Use $305M Q1 Tariff Refund To...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/cost-stock-edges-overnight-costco-031305741.html",
-   "publishedAt": "2026-12-11T11:27:40+00:00"
+   "text": "Costco Is Launching Its Own Line of Prebiotic Sodas. What This Means for COST...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-launching-own-line-prebiotic-120843473.html",
+   "publishedAt": "2026-12-14T15:39:32+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.08430635289771304,
-  "p50": 0.21073081662037652,
+  "p50": 0.21019080677077717,
   "p95": 0.6611386612540642,
   "min": -0.1967779267526213,
   "max": 0.7517844965197293,
-  "windows": 1496
+  "windows": 1498
  },
- "asOf": "2026-12-12T11:27:40+00:00",
- "priceAsOf": "2026-12-11",
+ "asOf": "2026-12-15T15:39:32+00:00",
+ "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
