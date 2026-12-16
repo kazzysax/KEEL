@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "Gold Price Today on December 15, 2026",
-   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-15-110831365.html",
-   "publishedAt": "2026-12-15T10:39:34+00:00"
+   "text": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes",
+   "sourceUrl": "https://seekingalpha.com/news/4682381-gold-price-extends-retreat-on-strong-dollar-outlook-for-more-fed-rate-hikes",
+   "publishedAt": "2026-12-15T09:36:52+00:00"
   },
   {
    "kind": "news",
-   "text": "RING Declares $0.5432 Distribution: Is the Gold Miners ETF's Payout Safe?",
-   "sourceUrl": "https://www.gurufocus.com/news/9257360/ring-declares-05432-distribution-is-the-gold-miners-etfs-payout-safe",
-   "publishedAt": "2026-12-15T15:00:34+00:00"
+   "text": "Gold price today, Tuesday, November 17, 2026: Gold opens at lowest price since September 29, 2025",
+   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-november-17-2026-gold-opens-at-lowest-price-since-september-29-2025-121421264.html",
+   "publishedAt": "2026-11-17T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Allied Gold (AAUC) Stock Price, Quote, News & History | Benzinga",
-   "sourceUrl": "https://www.benzinga.com/quote/AAUC",
-   "publishedAt": "2026-12-09T15:39:34+00:00"
+   "text": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision",
+   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html",
+   "publishedAt": "2026-12-10T09:36:52+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.9548598237884027,
   "windows": 1498
  },
- "asOf": "2026-12-15T15:39:34+00:00",
+ "asOf": "2026-12-16T09:36:52+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

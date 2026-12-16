@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "ProShares S&P 500 Dividend Aristocrats ETF Overview (NOBL) | Barron's",
-   "sourceUrl": "https://www.barrons.com/market-data/funds/nobl",
-   "publishedAt": "2026-12-10T15:39:33+00:00"
+   "text": "S&P 500 today: What investors need to know as the stock market opens",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/s-p-500-today-what-investors-need-to-know-as-the-stock-market-opens/ar-AA2jBUXF?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-29T09:36:51+00:00"
   },
   {
    "kind": "news",
-   "text": "23-Hour Stock Trading: New Market Hours, Rules and Risks",
-   "sourceUrl": "https://investorplace.com/dailylive/2026/12/23-hour-stock-trading-23-5/",
-   "publishedAt": "2026-12-08T15:39:33+00:00"
+   "text": "Move over, AI: This healthcare ETF has dwarfed the S&P 500's return in 2026",
+   "sourceUrl": "https://www.msn.com/en-us/money/other/move-over-ai-this-healthcare-etf-has-dwarfed-the-s-p-500-s-return-in-2026/ar-AA2jcSO2?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-10T09:36:51+00:00"
   },
   {
    "kind": "news",
-   "text": "...Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the...",
-   "sourceUrl": "https://247wallst.com/investing/2026/12/14/that-stock-could-go-down-considerably-suze-orman-just-warned-if-nvidia-breaks-this-price-an-sp-500-index-fund-has-fallen-on-every-one-of-the-stocks-7-worst-days-since-october/",
-   "publishedAt": "2026-12-15T01:39:33+00:00"
+   "text": "A New S&P 500 ETF Targets High-Single-Digit Payouts\u2014But Caps the Upside",
+   "sourceUrl": "https://finance.yahoo.com/markets/options/articles/p-500-etf-targets-high-123500245.html",
+   "publishedAt": "2026-12-13T09:36:51+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.7750444604115636,
   "windows": 1498
  },
- "asOf": "2026-12-15T15:39:33+00:00",
+ "asOf": "2026-12-16T09:36:51+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

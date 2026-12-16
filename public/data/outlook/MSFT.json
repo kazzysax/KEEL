@@ -23,21 +23,21 @@
   },
   {
    "kind": "news",
-   "text": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-hits-lowest-since-150800615.html",
-   "publishedAt": "2026-12-15T15:08:00+00:00"
+   "text": "Microsoft stock falls Wednesday: What's going on?",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/microsoft-stock-falls-wednesday-what-s-going-on/ar-AA2jcNU4?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-10T09:36:48+00:00"
   },
   {
    "kind": "news",
-   "text": "Is Microsoft Stock At $440 Worth The AI Wait?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-440-worth-ai-121814376.html",
-   "publishedAt": "2026-12-14T12:18:00+00:00"
+   "text": "Microsoft stock could rally 46%, JPMorgan says \u2014 why it likes the dip",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-could-rally-46-jpmorgan-says-why-it-likes-the-dip/ar-AA2jCKGB?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-01T09:36:48+00:00"
   },
   {
    "kind": "news",
-   "text": "Why is Microsoft stock rising in premarket trading on Tuesday?",
-   "sourceUrl": "https://invezz.com/news/2026/12/15/why-is-microsoft-stock-rising-in-premarket-trading-on-tuesday/",
-   "publishedAt": "2026-12-15T07:59:00+00:00"
+   "text": "Why Microsoft stock is up in premarket trading on Tuesday?",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/why-microsoft-stock-is-up-in-premarket-trading-on-tuesday/ar-AA2j7Kbr?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-09T09:36:48+00:00"
   }
  ],
  "historical12m": {
@@ -48,7 +48,7 @@
   "max": 0.7731916500710374,
   "windows": 1498
  },
- "asOf": "2026-12-15T15:39:31+00:00",
+ "asOf": "2026-12-16T09:36:49+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

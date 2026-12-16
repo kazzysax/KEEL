@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "Walmart (WMT) Stock May Be Fully Valued After Earnings News",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-may-fully-010939760.html",
-   "publishedAt": "2026-11-22T00:00:00+00:00"
+   "text": "Walmart recalls: Return these 3 products ASAP",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/walmart-recalls-return-3-products-120105116.html",
+   "publishedAt": "2026-12-12T09:36:49+00:00"
   },
   {
    "kind": "news",
-   "text": "How to Buy Walmart Stock (WMT) in 2026",
-   "sourceUrl": "https://www.fool.com/investing/how-to-invest/stocks/how-to-invest-in-walmart-stock/",
-   "publishedAt": "2026-11-11T00:00:00+00:00"
+   "text": "Home Depot vs. Walmart: Which Stock Is the Better Buy in December?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-walmart-stock-195002276.html",
+   "publishedAt": "2026-12-13T09:36:49+00:00"
   },
   {
    "kind": "news",
-   "text": "Should You Buy Walmart Stock Before Nov. 19? History Has a Clear Answer.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/should-you-buy-walmart-stock-before-nov-19-history-has-a-clear-answer/ar-AA2hJ3RU?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-18T00:00:00+00:00"
+   "text": "Walmart (WMT) Shares Slip as Put Activity Jumps to 1.33 Put/Call Ratio",
+   "sourceUrl": "https://www.gurufocus.com/news/9257911/walmart-wmt-shares-slip-as-put-activity-jumps-to-133-putcall-ratio",
+   "publishedAt": "2026-12-15T21:36:49+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.9019919854400682,
   "windows": 1498
  },
- "asOf": "2026-12-15T15:39:31+00:00",
+ "asOf": "2026-12-16T09:36:49+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

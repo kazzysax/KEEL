@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "MSI DCF Analysis: Intrinsic Value $309 vs Price $555",
-   "sourceUrl": "https://www.gurufocus.com/news/9256878/msi-dcf-analysis-intrinsic-value-309-vs-price-555",
-   "publishedAt": "2026-12-15T12:39:36+00:00"
+   "text": "How to Buy Tokenized US Stocks and Treasuries in 2026",
+   "sourceUrl": "https://coincentral.com/how-to-buy-tokenized-us-stocks-and-treasuries-in-2026/",
+   "publishedAt": "2026-12-14T09:36:53+00:00"
   },
   {
    "kind": "news",
-   "text": "...Considerably,\u2019 Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-could-down-considerably-suze-011700100.html",
-   "publishedAt": "2026-12-15T01:39:36+00:00"
+   "text": "T. Rowe Price Group (TROW) Keeps Bearish View On US Treasuries",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-141437699.html",
+   "publishedAt": "2026-11-17T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "US housing market to stay depressed as mortgage rates stick above 7%: Reuters...",
-   "sourceUrl": "https://whtc.com/2026/12/11/us-housing-market-to-stay-depressed-as-mortgage-rates-stick-above-7-reuters-poll/",
-   "publishedAt": "2026-12-11T15:39:36+00:00"
+   "text": "BlackRock Turns Bullish on Short-Term Bonds, Downgrades Stocks",
+   "sourceUrl": "https://www.bloomberg.com/news/articles/2026-10-12/blackrock-turns-bullish-on-short-term-bonds-downgrades-stocks",
+   "publishedAt": "2026-10-12T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.1829550567318068,
   "windows": 1498
  },
- "asOf": "2026-12-15T15:39:36+00:00",
+ "asOf": "2026-12-16T09:36:54+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
