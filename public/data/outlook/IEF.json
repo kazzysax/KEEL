@@ -26,12 +26,6 @@
    "text": "High-Yield REITs vs. 10-Year Treasuries: Which Is the Better Buy?",
    "sourceUrl": "https://finance.yahoo.com/real-estate/articles/high-yield-reits-vs-10-205900173.html",
    "publishedAt": "2026-10-16T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three...",
-   "sourceUrl": "https://www.ajc.com/news/2026/12/the-average-us-30-year-mortgage-rate-rises-to-723-its-first-increase-in-three-weeks/",
-   "publishedAt": "2026-12-10T09:36:53+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +36,7 @@
   "max": 0.12187064774468692,
   "windows": 1498
  },
- "asOf": "2026-12-16T09:36:53+00:00",
+ "asOf": "2026-12-17T01:54:13+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

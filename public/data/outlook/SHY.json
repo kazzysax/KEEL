@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "F/m US Treasury 3 Month Bill Fund (TBIL) Stock Price, Quote, News & History |...",
-   "sourceUrl": "https://www.benzinga.com/quote/TBIL",
-   "publishedAt": "2026-12-10T09:36:52+00:00"
+   "text": "Vanguard Short-Term Treasury ETF vs. iShares Corporate Bond ETF",
+   "sourceUrl": "https://www.fool.com/coverage/etfs/2026/11/19/vanguard-short-term-treasury-etf-vs-ishares-corporate-bond-etf/",
+   "publishedAt": "2026-11-19T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "iShares 0-3 Month Treasury Bond ETF (SGOV) Stock Price, Quote, News & History |...",
-   "sourceUrl": "https://www.benzinga.com/quote/SGOV",
-   "publishedAt": "2026-12-10T09:36:52+00:00"
+   "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
+   "sourceUrl": "https://www.miamiherald.com/news/nation-world/national/article317598733.html",
+   "publishedAt": "2026-10-13T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "3 U.S. Financial Stocks Built for Higher Short Term Yields",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/3-u-financial-stocks-built-151149189.html",
-   "publishedAt": "2026-12-15T15:36:52+00:00"
+   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+   "publishedAt": "2026-10-01T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.06956487375048614,
   "windows": 1498
  },
- "asOf": "2026-12-16T09:36:52+00:00",
+ "asOf": "2026-12-17T01:54:13+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

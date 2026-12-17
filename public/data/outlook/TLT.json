@@ -17,21 +17,9 @@
   },
   {
    "kind": "news",
-   "text": "How to Buy Tokenized US Stocks and Treasuries in 2026",
-   "sourceUrl": "https://coincentral.com/how-to-buy-tokenized-us-stocks-and-treasuries-in-2026/",
-   "publishedAt": "2026-12-14T09:36:53+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "T. Rowe Price Group (TROW) Keeps Bearish View On US Treasuries",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-141437699.html",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "BlackRock Turns Bullish on Short-Term Bonds, Downgrades Stocks",
-   "sourceUrl": "https://www.bloomberg.com/news/articles/2026-10-12/blackrock-turns-bullish-on-short-term-bonds-downgrades-stocks",
-   "publishedAt": "2026-10-12T00:00:00+00:00"
+   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+   "publishedAt": "2026-10-01T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +30,7 @@
   "max": 0.1829550567318068,
   "windows": 1498
  },
- "asOf": "2026-12-16T09:36:54+00:00",
+ "asOf": "2026-12-17T01:54:14+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

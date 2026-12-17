@@ -23,21 +23,21 @@
   },
   {
    "kind": "news",
-   "text": "Microsoft stock falls Wednesday: What's going on?",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/microsoft-stock-falls-wednesday-what-s-going-on/ar-AA2jcNU4?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-10T09:36:48+00:00"
+   "text": "Stock Market News for Dec 15, 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-15-132900279.html",
+   "publishedAt": "2026-12-15T01:54:10+00:00"
   },
   {
    "kind": "news",
-   "text": "Microsoft stock could rally 46%, JPMorgan says \u2014 why it likes the dip",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-could-rally-46-jpmorgan-says-why-it-likes-the-dip/ar-AA2jCKGB?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-01T09:36:48+00:00"
+   "text": "OpenAI and Microsoft are unleashing a doom-loop for news media",
+   "sourceUrl": "https://thehill.com/opinion/technology/6281911-ai-copyright-lawsuit-ny-times/",
+   "publishedAt": "2026-12-16T14:54:10+00:00"
   },
   {
    "kind": "news",
-   "text": "Why Microsoft stock is up in premarket trading on Tuesday?",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/why-microsoft-stock-is-up-in-premarket-trading-on-tuesday/ar-AA2j7Kbr?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-09T09:36:48+00:00"
+   "text": "Microsoft Stock: JPMorgan Sees 46% Upside - Microsoft (NASDAQ:MSFT)",
+   "sourceUrl": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64178498/microsoft-stock-jpmorgan-upside",
+   "publishedAt": "2026-12-16T01:54:10+00:00"
   }
  ],
  "historical12m": {
@@ -48,7 +48,7 @@
   "max": 0.7731916500710374,
   "windows": 1498
  },
- "asOf": "2026-12-16T09:36:49+00:00",
+ "asOf": "2026-12-17T01:54:10+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

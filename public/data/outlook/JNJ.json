@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
+   "text": "J&J stock falls 3% in a week: Buy the dip or stay cautious?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/j-j-stock-falls-3-in-a-week-buy-the-dip-or-stay-cautious/ar-AA2jBGzV?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-16T01:54:11+00:00"
+  },
+  {
+   "kind": "news",
    "text": "Johnson & Johnson raises long-term sales growth outlook: find out more",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/johnson-johnson-raises-long-term-sales-growth-outlook-find-out-more/ar-AA2j7MJH?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-09T09:36:50+00:00"
+   "publishedAt": "2026-12-09T01:54:11+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock Movers: Oracle, Marvell, Johnson & Johnson",
-   "sourceUrl": "https://www.bloomberg.com/news/audio/2026-12-14/stock-movers-oracle-marvell-johnson-johnson-podcast",
-   "publishedAt": "2026-12-15T09:36:50+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/guggenheim-raises-johnson-johnson-target-143726831.html",
-   "publishedAt": "2026-11-28T09:36:50+00:00"
+   "text": "Johnson & Johnson (JNJ) Stock May Be 28% Undervalued As TREMFYA Data Impresses",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-may-091145136.html",
+   "publishedAt": "2026-10-13T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.7557674082585883,
   "windows": 1498
  },
- "asOf": "2026-12-16T09:36:50+00:00",
+ "asOf": "2026-12-17T01:54:11+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

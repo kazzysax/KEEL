@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
+   "text": "Can S&P 500 investors escape AI stock risks? Vanguard research shows how.",
+   "sourceUrl": "https://www.msn.com/en-us/technology/artificial-intelligence/can-s-p-500-investors-escape-ai-stock-risks-vanguard-research-shows-how/ar-AA2jdG7S?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-10T01:54:11+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Markets News, Dec. 16, 2026: S&P 500, Nasdaq Jump After Two Days of Big Losses as AI Stocks Soar; Nvidia and AMD Lead Chip Sector Rally",
+   "sourceUrl": "https://www.investopedia.com/stock-market-today-dow-jones-today-s-and-p-500-nasdaq-12162026-12383696",
+   "publishedAt": "2026-12-14T01:54:11+00:00"
+  },
+  {
+   "kind": "news",
    "text": "S&P 500 today: What investors need to know as the stock market opens",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/s-p-500-today-what-investors-need-to-know-as-the-stock-market-opens/ar-AA2jBUXF?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-29T09:36:51+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Move over, AI: This healthcare ETF has dwarfed the S&P 500's return in 2026",
-   "sourceUrl": "https://www.msn.com/en-us/money/other/move-over-ai-this-healthcare-etf-has-dwarfed-the-s-p-500-s-return-in-2026/ar-AA2jcSO2?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-10T09:36:51+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "A New S&P 500 ETF Targets High-Single-Digit Payouts\u2014But Caps the Upside",
-   "sourceUrl": "https://finance.yahoo.com/markets/options/articles/p-500-etf-targets-high-123500245.html",
-   "publishedAt": "2026-12-13T09:36:51+00:00"
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/s-p-500-today-what-investors-need-to-know-as-the-stock-market-opens/ar-AA2jBUXF?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-16T01:54:11+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.7750444604115636,
   "windows": 1498
  },
- "asOf": "2026-12-16T09:36:51+00:00",
+ "asOf": "2026-12-17T01:54:12+00:00",
  "priceAsOf": "2026-12-15",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
