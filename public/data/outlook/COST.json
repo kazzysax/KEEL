@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +14%; past 12 months: +19% (historical closes).",
+   "text": "Past 3 months: +16%; past 12 months: +21% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-17"
+   "publishedAt": "2026-12-18"
   },
   {
    "kind": "price",
-   "text": "Trades +4% vs its 200-day average and -8% from its 52-week high.",
+   "text": "Trades +6% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-17"
+   "publishedAt": "2026-12-18"
+  },
+  {
+   "kind": "news",
+   "text": "Is Costco stock a buy under $1,100?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/is-costco-stock-a-buy-under-1100/ar-AA2jgsGr?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-11T00:52:38+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Costco Is Outlining a New Growth Plan. What That Means for COST Stock Investors Here.",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-outlining-growth-plan-means-204600340.html",
+   "publishedAt": "2026-12-16T00:52:38+00:00"
   },
   {
    "kind": "news",
    "text": "Costco stock gets a downgrade. Why its rally may have run out of road.",
    "sourceUrl": "https://www.msn.com/en-us/news/other/costco-stock-gets-a-downgrade-why-its-rally-may-have-run-out-of-road/ar-AA2jwOxB?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-15T00:57:45+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Is Costco stock a buy under $1,100?",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/is-costco-stock-a-buy-under-1-100/ar-AA2jgsGr?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-11T00:57:45+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Costco Is Up 17% in a Year. Jefferies Says That\u2019s Enough",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-17-jefferies-says-enough-064115703.html",
-   "publishedAt": "2026-12-16T00:57:45+00:00"
+   "publishedAt": "2026-12-15T00:52:38+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.08139919050557332,
   "p50": 0.20991558532521437,
-  "p95": 0.6611386612540642,
+  "p95": 0.6610161498291185,
   "min": -0.1967779267526213,
   "max": 0.7517844965197293,
-  "windows": 1500
+  "windows": 1501
  },
- "asOf": "2026-12-18T00:57:45+00:00",
- "priceAsOf": "2026-12-17",
+ "asOf": "2026-12-19T00:52:38+00:00",
+ "priceAsOf": "2026-12-18",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -15%; past 12 months: -14% (historical closes).",
+   "text": "Past 3 months: -16%; past 12 months: -16% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-17"
+   "publishedAt": "2026-12-18"
   },
   {
    "kind": "price",
-   "text": "Trades -14% vs its 200-day average and -32% from its 52-week high.",
+   "text": "Trades -15% vs its 200-day average and -33% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-17"
+   "publishedAt": "2026-12-18"
   },
   {
    "kind": "news",
-   "text": "Gold Price Today on December 17, 2026",
-   "sourceUrl": "https://www.usatoday.com/story/money/investing/2026/12/17/gold-price-on-december-17-2026/93275595007/",
-   "publishedAt": "2026-12-17T10:57:48+00:00"
+   "text": "Gold Price Today: Gold Falls 1.94% on December 16, 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-16-110925837.html",
+   "publishedAt": "2026-12-16T00:52:41+00:00"
   },
   {
    "kind": "news",
-   "text": "KGC Deadline: KGC Investors Have Opportunity to Lead Kinross Gold Corporation...",
-   "sourceUrl": "https://www.fox44news.com/business/press-releases/cision/20261217DC23397/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit",
-   "publishedAt": "2026-12-17T23:57:48+00:00"
+   "text": "Gold News: Fed Rate Hike Outlook and Strong Dollar Pressure Gold Prices",
+   "sourceUrl": "https://www.fxempire.com/forecasts/article/gold-news-fed-rate-hike-outlook-and-strong-dollar-pressure-gold-prices-1653486",
+   "publishedAt": "2026-12-18T13:52:41+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold prices today, Monday, December 14, 2026: Gold prices remain under $3,800 as...",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-14-2026-gold-prices-remain-under-3800-as-g20-leaders-summit-begins-this-week-122954417.html",
-   "publishedAt": "2026-12-14T00:57:48+00:00"
+   "text": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI",
+   "sourceUrl": "https://www.fxempire.com/forecasts/article/gold-news-dollar-hits-20-month-high-as-gold-prices-fall-ahead-of-ppi-1652284",
+   "publishedAt": "2026-12-15T00:52:41+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07668884626491723,
-  "p50": 0.12568825581151688,
-  "p95": 0.5884083775183933,
-  "min": -0.15338553139833278,
+  "p5": -0.07669011628820299,
+  "p50": 0.12488403952542693,
+  "p95": 0.5848514191596321,
+  "min": -0.16354032636206162,
   "max": 0.9548598237884027,
-  "windows": 1500
+  "windows": 1501
  },
- "asOf": "2026-12-18T00:57:48+00:00",
- "priceAsOf": "2026-12-17",
+ "asOf": "2026-12-19T00:52:41+00:00",
+ "priceAsOf": "2026-12-18",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
