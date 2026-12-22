@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -0%; past 12 months: +25% (historical closes).",
+   "text": "Past 3 months: +1%; past 12 months: +26% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "price",
-   "text": "Trades +9% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades +10% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "news",
-   "text": "Here's What I Think of Apple Stock for 2027",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/17/here-s-what-i-think-of-apple-stock-for-2027/",
-   "publishedAt": "2026-12-17T08:40:00+00:00"
+   "text": "What's going on with Apple stock Friday?",
+   "sourceUrl": "https://www.msn.com/en-us/money/general/what-s-going-on-with-apple-stock-friday/ar-AA2jRYrJ?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-19T02:51:05+00:00"
   },
   {
    "kind": "news",
-   "text": "Apple's newest iPhone could kick off a big upgrade cycle. Is the stock a buy before 2027?",
-   "sourceUrl": "https://www.msn.com/en-us/technology/hardware-and-devices/apple-s-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/ar-AA2jTh2F",
-   "publishedAt": "2026-12-19T00:10:01+00:00"
+   "text": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-36-121211614.html",
+   "publishedAt": "2026-12-19T02:51:05+00:00"
   },
   {
    "kind": "news",
-   "text": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/13/apple-stock-price-end-2027-wall-street-hint-it-may-shock-you/",
-   "publishedAt": "2026-12-13T13:45:00+00:00"
+   "text": "Apple has given Micron an $8.5 billion opportunity. 3 missing details matter for MU stock.",
+   "sourceUrl": "https://www.msn.com/en-us/technology/hardware-and-devices/apple-has-given-micron-an-8-5-billion-opportunity-3-missing-details-matter-for-mu-stock/ar-AA2k0cZo?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-21T02:51:05+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.07890723327855076,
-  "p50": 0.23211162542407404,
+  "p50": 0.23224909840905528,
   "p95": 0.6709161387357692,
   "min": -0.3017231649837372,
   "max": 1.2015402862477123,
-  "windows": 1501
+  "windows": 1502
  },
- "asOf": "2026-12-19T00:52:37+00:00",
- "priceAsOf": "2026-12-18",
+ "asOf": "2026-12-22T02:51:05+00:00",
+ "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

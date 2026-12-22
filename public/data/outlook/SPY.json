@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -6%; past 12 months: +10% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +9% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "price",
-   "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
+   "text": "Trades -0% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "news",
-   "text": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/etf-crushing-p-500-nearly-164831942.html",
-   "publishedAt": "2026-12-16T00:52:40+00:00"
+   "text": "Building Resilience: Why Wedbush Loves Rubrik Stock as a Top Pick in 2027",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/building-resilience-why-wedbush-loves-192221896.html",
+   "publishedAt": "2026-12-21T19:51:09+00:00"
   },
   {
    "kind": "news",
-   "text": "Own the S&P 500 and the Nasdaq-100? You might be taking more risk than you realize.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/own-the-s-p-500-and-the-nasdaq-100-you-might-be-taking-more-risk-than-you-realize/ar-AA2jHX6J?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-17T00:52:40+00:00"
+   "text": "(GOOGL) Leads S&P 500 to Best Four-Day Gain Since April 2025",
+   "sourceUrl": "https://www.gurufocus.com/news/9266523/googl-leads-sp-500-to-best-fourday-gain-since-april-2025",
+   "publishedAt": "2026-12-21T22:51:09+00:00"
   },
   {
    "kind": "news",
-   "text": "Joel Greenblatt Wrote \u2018The Little Book That Beats the Market.\u2019 His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/joel-greenblatt-wrote-little-book-213325921.html",
-   "publishedAt": "2026-12-18T00:52:40+00:00"
+   "text": "Cathie Wood Is Dumping Nvidia to Buy Kratos, a Drone Stock Down 75%. Why You Sho...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumping-nvidia-buy-180233478.html",
+   "publishedAt": "2026-12-21T17:51:09+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.4041348536071683,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1501
+  "windows": 1502
  },
- "asOf": "2026-12-19T00:52:40+00:00",
- "priceAsOf": "2026-12-18",
+ "asOf": "2026-12-22T02:51:09+00:00",
+ "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

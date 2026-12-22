@@ -5,33 +5,21 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +0%; past 12 months: -3% (historical closes).",
+   "text": "Past 3 months: -0%; past 12 months: -3% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "price",
    "text": "Trades -1% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
-   "kind": "news",
-   "text": "US Treasuries slip as yield curve steepens on data",
-   "sourceUrl": "https://cryptobriefing.com/us-treasuries-slip-as-yield-curve-steepens-on-data/",
-   "publishedAt": "2026-12-17T00:52:42+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Retirees weigh 10-year US treasuries at 5% yield",
-   "sourceUrl": "https://www.msn.com/en-xl/money/general/10-year-us-treasury-yields-near-5-retirees-weigh-investment-timing/ar-AA2gnPim?ocid=BingNewsVerp",
-   "publishedAt": "2026-10-30T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
-   "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-   "publishedAt": "2026-12-01T00:00:00+00:00"
+   "kind": "note",
+   "text": "No headlines could be fetched, so this outlook uses price data only.",
+   "sourceUrl": null,
+   "publishedAt": null
   }
  ],
  "historical12m": {
@@ -40,10 +28,10 @@
   "p95": 0.08112693489894696,
   "min": -0.18228717258502647,
   "max": 0.12187064774468692,
-  "windows": 1501
+  "windows": 1502
  },
- "asOf": "2026-12-19T00:52:42+00:00",
- "priceAsOf": "2026-12-18",
+ "asOf": "2026-12-22T02:51:10+00:00",
+ "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

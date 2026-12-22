@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -3%; past 12 months: +34% (historical closes).",
+   "text": "Past 3 months: -2%; past 12 months: +36% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "price",
-   "text": "Trades -2% vs its 200-day average and -18% from its 52-week high.",
+   "text": "Trades -1% vs its 200-day average and -17% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "news",
-   "text": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the...",
-   "sourceUrl": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/",
-   "publishedAt": "2026-12-13T00:52:39+00:00"
+   "text": "Oil sinks and Exxon Mobil falls 5%. A 68-year-old who bought 2,000 shares the day the Dow replaced it with Salesforce lost $17,000 and is still up $225,000",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/ar-AA2jrfM7?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-17T02:51:08+00:00"
   },
   {
    "kind": "news",
-   "text": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield",
-   "sourceUrl": "https://www.gurufocus.com/news/9259806/exxon-mobil-stocks-move-lower-after-signing-iraq-term-sheet-for-majnoon-oilfield",
-   "publishedAt": "2026-12-17T00:52:39+00:00"
+   "text": "Chevron vs. Exxon Mobil: The Better Energy Stock for the Next 5 Years",
+   "sourceUrl": "https://247wallst.com/investing/2026/08/20/chevron-vs-exxon-mobil-the-better-energy-stock-for-the-next-5-years/",
+   "publishedAt": "2026-08-20T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Exxon Mobil (XOM) Nears Approval of $45B Mozambique and Papua New Guinea LNG...",
-   "sourceUrl": "https://www.gurufocus.com/news/9254192/exxon-mobil-xom-nears-approval-of-45b-mozambique-and-papua-new-guinea-lng-projects",
-   "publishedAt": "2026-12-14T00:52:39+00:00"
+   "text": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
+   "sourceUrl": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-oilfield-deals-105726352.html",
+   "publishedAt": "2026-12-21T02:51:08+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.07198899394551772,
-  "p50": 0.3048683414725015,
+  "p50": 0.30546505231994536,
   "p95": 0.8247270847197199,
   "min": -0.3721870299963359,
   "max": 1.1851240958603309,
-  "windows": 1501
+  "windows": 1502
  },
- "asOf": "2026-12-19T00:52:39+00:00",
- "priceAsOf": "2026-12-18",
+ "asOf": "2026-12-22T02:51:08+00:00",
+ "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

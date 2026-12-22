@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +7%; past 12 months: +35% (historical closes).",
+   "text": "Past 3 months: +5%; past 12 months: +34% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "price",
-   "text": "Trades +10% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades +9% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-18"
+   "publishedAt": "2026-12-21"
   },
   {
    "kind": "news",
-   "text": "Coca-Cola vs P&G: Staples rotation crowns a clear income winner",
-   "sourceUrl": "https://www.msn.com/en-us/money/economy/coca-cola-vs-p-g-staples-rotation-crowns-a-clear-income-winner/ar-AA2jMdKY?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-18T00:52:38+00:00"
+   "text": "Coca-Cola Is the Most Boring Stock I Own. After 64 Years of Dividend Raises, I'll Never Sell.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/coca-cola-is-the-most-boring-stock-i-own-after-64-years-of-dividend-raises-i-ll-never-sell/ar-AA2iiiIu?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-26T00:00:00+00:00"
   },
   {
    "kind": "news",
    "text": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
    "sourceUrl": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/",
-   "publishedAt": "2026-12-11T00:52:38+00:00"
+   "publishedAt": "2026-12-11T02:51:07+00:00"
   },
   {
    "kind": "news",
-   "text": "Coca-Cola vs. Monster Beverage: Which Consumer Goods Stock Is a Better Buy for 2027?",
-   "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/11/18/coca-cola-vs-monster-beverage-which-consumer-goods-stock-is-a-better-buy-for-2027/",
-   "publishedAt": "2026-11-18T00:00:00+00:00"
+   "text": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?",
+   "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/12/14/coca-cola-vs-mcdonald-s-which-is-the-better-dividend-stock-to-own-in-2027/",
+   "publishedAt": "2026-12-15T02:51:07+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.042607687308114595,
-  "p50": 0.12861793859453363,
-  "p95": 0.3395210649198699,
+  "p50": 0.1292188462905135,
+  "p95": 0.34210813400529116,
   "min": -0.15396303665947697,
   "max": 0.4469137429921173,
-  "windows": 1501
+  "windows": 1502
  },
- "asOf": "2026-12-19T00:52:38+00:00",
- "priceAsOf": "2026-12-18",
+ "asOf": "2026-12-22T02:51:07+00:00",
+ "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
