@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "Coca-Cola Is the Most Boring Stock I Own. After 64 Years of Dividend Raises, I'll Never Sell.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/coca-cola-is-the-most-boring-stock-i-own-after-64-years-of-dividend-raises-i-ll-never-sell/ar-AA2iiiIu?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-26T00:00:00+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/",
-   "publishedAt": "2026-12-11T02:51:07+00:00"
+   "text": "What Could Send Coca-Cola Stock Higher?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/could-send-coca-cola-stock-113442413.html",
+   "publishedAt": "2026-12-18T01:42:08+00:00"
   },
   {
    "kind": "news",
    "text": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?",
    "sourceUrl": "https://www.fool.com/coverage/better-buy/2026/12/14/coca-cola-vs-mcdonald-s-which-is-the-better-dividend-stock-to-own-in-2027/",
-   "publishedAt": "2026-12-15T02:51:07+00:00"
+   "publishedAt": "2026-12-15T01:42:08+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Better Dividend Stock: Coca-Cola vs. Lowe\u2019s",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-coca-cola-113655688.html",
+   "publishedAt": "2026-12-14T01:42:08+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.4469137429921173,
   "windows": 1502
  },
- "asOf": "2026-12-22T02:51:07+00:00",
+ "asOf": "2026-12-23T01:42:08+00:00",
  "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

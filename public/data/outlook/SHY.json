@@ -17,12 +17,6 @@
   },
   {
    "kind": "news",
-   "text": "3 U.S. Financial Stocks Built for Higher Short Term Yields",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/3-u-financial-stocks-built-151149189.html",
-   "publishedAt": "2026-12-16T02:51:10+00:00"
-  },
-  {
-   "kind": "news",
    "text": "1NVEST ICE US Treasury Short Bond Index STANLIB Feeder ETF ()",
    "sourceUrl": "https://www.moneyweb.co.za/tools-and-data/click-a-unit-trust/ETFUSD/",
    "publishedAt": "2026-09-30T00:00:00+00:00"
@@ -32,6 +26,12 @@
    "text": "BlackRock cools on US stocks, turns bullish on short-dated Treasuries",
    "sourceUrl": "https://www.sacbee.com/news/nation-world/national/article317598733.html",
    "publishedAt": "2026-10-13T00:00:00+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+   "publishedAt": "2026-10-01T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.06956487375048614,
   "windows": 1502
  },
- "asOf": "2026-12-22T02:51:10+00:00",
+ "asOf": "2026-12-23T01:42:10+00:00",
  "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

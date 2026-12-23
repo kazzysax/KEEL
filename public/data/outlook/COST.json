@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "Costco stock cools as Jefferies downgrades on valuation. How to play COST here.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/costco-stock-cools-as-jefferies-downgrades-on-valuation-how-to-play-cost-here/ar-AA2jOb7r?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-18T02:51:06+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Costco Stock and Tariff Refunds: Why Lower Prices Could Weigh on Q2",
-   "sourceUrl": "https://admiralmarkets.com/analytics/traders-blog/costco-tariff-refunds-lower-prices-q2",
-   "publishedAt": "2026-12-21T02:51:06+00:00"
+   "text": "Costco hasn't split its stock since 2000. Here's why 2027 could be the year.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/costco-hasn-t-split-its-stock-since-2000-here-s-why-2027-could-be-the-year/ar-AA2ib61a?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-25T00:00:00+00:00"
   },
   {
    "kind": "news",
    "text": "Costco trades like a tech stock\u2014and that\u2019s becoming a problem",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/costco-stock-gets-a-downgrade-why-its-rally-may-have-run-out-of-road/ar-AA2jwOxB?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-15T02:51:06+00:00"
+   "publishedAt": "2026-12-15T01:42:08+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Costco Remains A Favorite Dividend Growth Stock, Still A Sell At 46x Earnings",
+   "sourceUrl": "https://seekingalpha.com/article/4977866-costco-remains-favorite-dividend-growth-stock-sell-at-46x-earnings",
+   "publishedAt": "2026-12-16T01:42:08+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.7517844965197293,
   "windows": 1502
  },
- "asOf": "2026-12-22T02:51:06+00:00",
+ "asOf": "2026-12-23T01:42:08+00:00",
  "priceAsOf": "2026-12-21",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
