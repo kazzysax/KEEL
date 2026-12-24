@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -2%; past 12 months: -6% (historical closes).",
+   "text": "Past 3 months: -0%; past 12 months: -6% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "price",
    "text": "Trades -3% vs its 200-day average and -9% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
-  },
-  {
-   "kind": "news",
-   "text": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
-   "sourceUrl": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
-   "publishedAt": "2026-12-18T01:42:11+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
-   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
-   "publishedAt": "2026-10-01T00:00:00+00:00"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "news",
    "text": "CRE Sales Volume Dips Again In November, Dragging Down Prices",
    "sourceUrl": "https://finance.yahoo.com/real-estate/articles/cre-sales-volume-dips-again-173823379.html",
-   "publishedAt": "2026-12-19T01:42:11+00:00"
+   "publishedAt": "2026-12-19T01:49:07+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Treasuries Outperforming Stocks as S&P 500 Ratio Hits Lowest Since June",
+   "sourceUrl": "https://beincrypto.com/treasuries-outperforming-stocks-sp-500-ratio/",
+   "publishedAt": "2026-12-17T01:49:07+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Heico Stock Has Soared for Years\u2014Can Its Growth Still Justify the Price?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-soared-years-growth-151500847.html",
+   "publishedAt": "2026-12-18T01:49:07+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.07869143349601582,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1502
+  "windows": 1503
  },
- "asOf": "2026-12-23T01:42:11+00:00",
- "priceAsOf": "2026-12-21",
+ "asOf": "2026-12-24T01:49:07+00:00",
+ "priceAsOf": "2026-12-22",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

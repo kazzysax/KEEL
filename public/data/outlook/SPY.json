@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +9% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +8% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "price",
-   "text": "Trades -0% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
+  },
+  {
+   "kind": "news",
+   "text": "Is VOO still the best S&P 500 ETF? A breakdown of the top ETFs heading into 2027",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/is-voo-still-the-best-s-p-500-etf-a-breakdown-of-the-top-etfs-heading-into-2027/ar-AA2jPtZZ?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-19T01:49:05+00:00"
   },
   {
    "kind": "news",
    "text": "Prediction: This 1 Vanguard ETF will outperform the S&P 500 for the next decade",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/prediction-this-1-vanguard-etf-will-outperform-the-s-p-500-for-the-next-decade/ar-AA2jZCe0?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-21T01:42:09+00:00"
+   "publishedAt": "2026-12-21T01:49:05+00:00"
   },
   {
    "kind": "news",
-   "text": "S&P 500 jumps for fourth session amid a resurgence in AI rally \u2014 NVDA, ANT, DKNG, AMZN, UBER in focus",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/s-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/ar-AA2k5x4k?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-22T01:42:09+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Stock market today: Dow Jones, S&P 500 futures fall after Trump announces 100% tariff on anthracite coal\u2014TSLA, NVDA, ASML Holding in focus (updated)",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-jones-s-p-500-futures-fall-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-holding-in-focus-updated/ar-AA2k77nD?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-12T01:42:09+00:00"
+   "text": "ProShares S&P 500 ex-Technology ETF declares quarterly distribution of $0.456244",
+   "sourceUrl": "https://www.msn.com/en-us/technology/tech-companies/proshares-s-p-500-ex-technology-etf-declares-quarterly-distribution-of-0-456244/ar-AA2kdu3x?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-17T01:49:05+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.12499192841544915,
-  "p50": 0.1815737201109362,
+  "p50": 0.1815006330801252,
   "p95": 0.4041348536071683,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1502
+  "windows": 1503
  },
- "asOf": "2026-12-23T01:42:09+00:00",
- "priceAsOf": "2026-12-21",
+ "asOf": "2026-12-24T01:49:05+00:00",
+ "priceAsOf": "2026-12-22",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

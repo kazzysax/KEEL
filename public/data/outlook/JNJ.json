@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +24% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +25% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "price",
    "text": "Trades +1% vs its 200-day average and -11% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "news",
-   "text": "Can Johnson & Johnson Stock Jump 30%?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-stock-jump-30-110245160.html",
-   "publishedAt": "2026-12-16T01:42:08+00:00"
+   "text": "Shoppers take to downtown Johnson City businesses for last-minute gifts",
+   "sourceUrl": "https://www.wjhl.com/news/local/shoppers-take-to-downtown-johnson-city-businesses-for-last-minute-gifts/",
+   "publishedAt": "2026-12-23T20:49:05+00:00"
   },
   {
    "kind": "news",
-   "text": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/abbvie-vs-johnson-johnson-healthcare-150302537.html",
-   "publishedAt": "2026-12-05T00:00:00+00:00"
+   "text": "Johnson Controls (JCI) Stock Looks Fairly Priced Despite Record Backlog",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-controls-jci-stock-looks-010917699.html",
+   "publishedAt": "2026-12-23T01:49:05+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson Is Up 21% in a Year. Morgan Stanley Sees Another 21%",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-21-morgan-stanley-190737817.html",
-   "publishedAt": "2026-12-17T01:42:08+00:00"
+   "text": "What Is Johnson & Johnson (JNJ) Betting On With Its $1.1 Billion AI Cancer Deal?",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-betting-1-211306325.html",
+   "publishedAt": "2026-12-23T01:49:05+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5640877709727279,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1502
+  "windows": 1503
  },
- "asOf": "2026-12-23T01:42:08+00:00",
- "priceAsOf": "2026-12-21",
+ "asOf": "2026-12-24T01:49:05+00:00",
+ "priceAsOf": "2026-12-22",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

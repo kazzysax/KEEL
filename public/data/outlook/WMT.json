@@ -5,45 +5,39 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +10%; past 12 months: +7% (historical closes).",
+   "text": "Past 3 months: +11%; past 12 months: +8% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "price",
-   "text": "Trades +3% vs its 200-day average and -9% from its 52-week high.",
+   "text": "Trades +4% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "news",
-   "text": "Here is what to know beyond why Walmart Inc. (WMT) is a trending stock",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/here-is-what-to-know-beyond-why-walmart-inc-wmt-is-a-trending-stock/ar-AA2k82a1",
-   "publishedAt": "2026-12-22T13:00:06+00:00"
+   "text": "Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear",
+   "sourceUrl": "https://www.msn.com/en-in/news/other/walmart-stocks-fall-for-fifth-straight-session-amid-broader-us-market-sell-off-29-billion-tariff-refund-lawsuit-fear/ar-AA2jDs4E?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-17T01:49:03+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart stock is down over the last month, but shorting WMT puts is working",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/walmart-stock-is-down-over-the-last-month-but-shorting-wmt-puts-is-working/ar-AA2jRVaq",
-   "publishedAt": "2026-12-18T13:30:04+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Home Depot vs. Walmart: Which Stock Is the Better Buy in December?",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/13/home-depot-vs-walmart-which-stock-is-the-better-buy-in-december/",
-   "publishedAt": "2026-12-13T19:31:00+00:00"
+   "text": "Should One Number Scare You About Walmart Stock?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/one-number-scare-walmart-stock-163004074.html",
+   "publishedAt": "2026-12-15T01:49:03+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.06529517458163325,
-  "p50": 0.19721035642005136,
+  "p50": 0.19653597225032948,
   "p95": 0.6397938671274521,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1502
+  "windows": 1503
  },
- "asOf": "2026-12-23T01:42:07+00:00",
- "priceAsOf": "2026-12-21",
+ "asOf": "2026-12-24T01:49:03+00:00",
+ "priceAsOf": "2026-12-22",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -17%; past 12 months: -17% (historical closes).",
+   "text": "Past 3 months: -16%; past 12 months: -17% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "price",
-   "text": "Trades -16% vs its 200-day average and -33% from its 52-week high.",
+   "text": "Trades -16% vs its 200-day average and -34% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-21"
+   "publishedAt": "2026-12-22"
   },
   {
    "kind": "news",
-   "text": "Gold price today, Wednesday, December 16, 2026: Will gold prices have their worst year since 2013?",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-16-2026-will-gold-prices-have-their-worst-year-since-2013-122231793.html",
-   "publishedAt": "2026-12-17T01:42:10+00:00"
+   "text": "Gold Price Today on December 23, 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-23-110949592.html",
+   "publishedAt": "2026-12-23T10:49:06+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price today, Tuesday, December 15, 2026: Gold slides back to early-December prices",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-15-2026-gold-slides-back-to-early-december-prices-124337928.html",
-   "publishedAt": "2026-12-16T01:42:10+00:00"
+   "text": "SA Stock Price, Guru Trades & News | Seabridge Gold Inc - GuruFocus",
+   "sourceUrl": "https://www.gurufocus.com/stock/SA/summary",
+   "publishedAt": "2026-12-23T01:49:06+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price today, Tuesday, November 17, 2026: Gold opens at lowest price since September 29, 2025",
-   "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-november-17-2026-gold-opens-at-lowest-price-since-september-29-2025-121421264.html",
-   "publishedAt": "2026-11-17T00:00:00+00:00"
+   "text": "Gold News: Spot Gold Tests Tuesday\u2019s Low as Hot PCE Keeps Rate Hike Bets Firm",
+   "sourceUrl": "https://www.fxempire.com/forecasts/article/gold-news-spot-gold-tests-tuesdays-low-as-hot-pce-keeps-rate-hike-bets-firm-1654817",
+   "publishedAt": "2026-12-23T16:49:06+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07678385268142685,
-  "p50": 0.12488403952542693,
+  "p5": -0.07722433955802288,
+  "p50": 0.12436052683443011,
   "p95": 0.5848514191596321,
-  "min": -0.16880346624919929,
+  "min": -0.17377574619579972,
   "max": 0.9548598237884027,
-  "windows": 1502
+  "windows": 1503
  },
- "asOf": "2026-12-23T01:42:10+00:00",
- "priceAsOf": "2026-12-21",
+ "asOf": "2026-12-24T01:49:06+00:00",
+ "priceAsOf": "2026-12-22",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
