@@ -5,27 +5,27 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +11%; past 12 months: +8% (historical closes).",
+   "text": "Past 3 months: +15%; past 12 months: +10% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
    "text": "Trades +4% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
-  },
-  {
-   "kind": "news",
-   "text": "Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/walmart-stocks-fall-for-fifth-straight-session-amid-broader-us-market-sell-off-29-billion-tariff-refund-lawsuit-fear/ar-AA2jDs4E?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-17T01:49:03+00:00"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "news",
    "text": "Should One Number Scare You About Walmart Stock?",
    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/one-number-scare-walmart-stock-163004074.html",
-   "publishedAt": "2026-12-15T01:49:03+00:00"
+   "publishedAt": "2026-12-24T01:43:39+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html",
+   "publishedAt": "2026-12-07T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -34,10 +34,10 @@
   "p95": 0.6397938671274521,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1503
+  "windows": 1504
  },
- "asOf": "2026-12-24T01:49:03+00:00",
- "priceAsOf": "2026-12-22",
+ "asOf": "2026-12-25T01:43:39+00:00",
+ "priceAsOf": "2026-12-23",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

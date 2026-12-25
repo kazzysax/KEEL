@@ -7,19 +7,19 @@
    "kind": "price",
    "text": "Past 3 months: +6%; past 12 months: +36% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
    "text": "Trades +10% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "news",
    "text": "Better buy in 2027: Coca-Cola (KO) or PepsiCo (PEP)?",
    "sourceUrl": "https://www.msn.com/en-us/news/other/better-buy-in-2027-coca-cola-ko-or-pepsico-pep/ar-AA2k9ptH?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-23T01:49:04+00:00"
+   "publishedAt": "2026-12-23T01:43:40+00:00"
   },
   {
    "kind": "news",
@@ -29,21 +29,21 @@
   },
   {
    "kind": "news",
-   "text": "Coca-Cola Is Up 33% in a Year. UBS Still Sees More Upside",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-33-ubs-still-063926701.html",
-   "publishedAt": "2026-12-05T01:49:04+00:00"
+   "text": "Coca-Cola stock is up 35% in 2026. Here's why it can still beat the market in 2027.",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/coca-cola-stock-is-up-35-in-2026-here-s-why-it-can-still-beat-the-market-in-2027/ar-AA2jBINu?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-16T01:43:40+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.042607687308114595,
-  "p50": 0.1292188462905135,
-  "p95": 0.34276161287633333,
+  "p50": 0.1293267631988373,
+  "p95": 0.3435445584228489,
   "min": -0.15396303665947697,
   "max": 0.4469137429921173,
-  "windows": 1503
+  "windows": 1504
  },
- "asOf": "2026-12-24T01:49:04+00:00",
- "priceAsOf": "2026-12-22",
+ "asOf": "2026-12-25T01:43:40+00:00",
+ "priceAsOf": "2026-12-23",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

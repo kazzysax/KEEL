@@ -5,39 +5,39 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -10%; past 12 months: +9% (historical closes).",
+   "text": "Past 3 months: -9%; past 12 months: +10% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
-   "text": "Trades -3% vs its 200-day average and -12% from its 52-week high.",
+   "text": "Trades -1% vs its 200-day average and -11% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
    "text": "Recent volatility is high (38% annualised over 30 days).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "news",
-   "text": "Own the S&P 500 and the Nasdaq-100? You might be taking more risk than you realize.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/own-the-s-p-500-and-the-nasdaq-100-you-might-be-taking-more-risk-than-you-realize/ar-AA2jHX6J?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-17T01:49:05+00:00"
+   "text": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/2-tailwinds-could-help-anthropic-182500306.html",
+   "publishedAt": "2026-12-24T01:43:42+00:00"
   },
   {
    "kind": "news",
-   "text": "Should You Invest in the First Trust NASDAQ-100-Technology Sector Index Fund (QTEC)?",
-   "sourceUrl": "https://www.msn.com/en-us/money/technology/should-you-invest-in-the-first-trust-nasdaq-100-technology-sector-index-fund-qtec/ar-AA2kcofx?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-09T01:49:05+00:00"
+   "text": "Anthropic Nasdaq-100 Addition Forces ETF Share Purchases",
+   "sourceUrl": "https://ijr.com/discover/anthropic-joins-nasdaq-100-etfs-expected-to-buy-billions-3851d6f8",
+   "publishedAt": "2026-12-24T20:43:42+00:00"
   },
   {
    "kind": "news",
-   "text": "Should You Buy the Invesco QQQ ETF With the Nasdaq-100 Plummeting? Here's What History Says.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/should-you-buy-the-invesco-qqq-etf-with-the-nasdaq-100-plummeting-heres-what-history-says/ar-AA2idll1?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-25T00:00:00+00:00"
+   "text": "Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Invesco...",
+   "sourceUrl": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64439319/anthropic-stock-rebound-how-qqq-qqqm-investors-are-cashing-in",
+   "publishedAt": "2026-12-24T18:43:42+00:00"
   }
  ],
  "historical12m": {
@@ -46,10 +46,10 @@
   "p95": 0.5001759963460615,
   "min": -0.3475838939819028,
   "max": 0.9043423510863611,
-  "windows": 1503
+  "windows": 1504
  },
- "asOf": "2026-12-24T01:49:05+00:00",
- "priceAsOf": "2026-12-22",
+ "asOf": "2026-12-25T01:43:42+00:00",
+ "priceAsOf": "2026-12-23",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

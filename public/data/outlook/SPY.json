@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +8% (historical closes).",
+   "text": "Past 3 months: -4%; past 12 months: +8% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
-   "text": "Trades -1% vs its 200-day average and -7% from its 52-week high.",
+   "text": "Trades -0% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "news",
    "text": "Is VOO still the best S&P 500 ETF? A breakdown of the top ETFs heading into 2027",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/is-voo-still-the-best-s-p-500-etf-a-breakdown-of-the-top-etfs-heading-into-2027/ar-AA2jPtZZ?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-19T01:49:05+00:00"
+   "publishedAt": "2026-12-19T01:43:41+00:00"
   },
   {
    "kind": "news",
-   "text": "Prediction: This 1 Vanguard ETF will outperform the S&P 500 for the next decade",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/prediction-this-1-vanguard-etf-will-outperform-the-s-p-500-for-the-next-decade/ar-AA2jZCe0?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-21T01:49:05+00:00"
+   "text": "The Hidden Risk in Owning an S&P 500 ETF Right Now",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/the-hidden-risk-in-owning-an-s-p-500-etf-right-now/ar-AA2kcGmz?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-24T01:43:41+00:00"
   },
   {
    "kind": "news",
-   "text": "ProShares S&P 500 ex-Technology ETF declares quarterly distribution of $0.456244",
-   "sourceUrl": "https://www.msn.com/en-us/technology/tech-companies/proshares-s-p-500-ex-technology-etf-declares-quarterly-distribution-of-0-456244/ar-AA2kdu3x?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-17T01:49:05+00:00"
+   "text": "Your S&P 500 ETF might be hiding a sneaky risk. What investors need to know right now.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/your-s-p-500-etf-might-be-hiding-a-sneaky-risk-what-investors-need-to-know-right-now/ar-AA2jQYKw?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-19T01:43:41+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.4041348536071683,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1503
+  "windows": 1504
  },
- "asOf": "2026-12-24T01:49:05+00:00",
- "priceAsOf": "2026-12-22",
+ "asOf": "2026-12-25T01:43:41+00:00",
+ "priceAsOf": "2026-12-23",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

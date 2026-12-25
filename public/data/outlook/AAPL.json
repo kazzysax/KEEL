@@ -1,49 +1,49 @@
 {
  "ticker": "AAPL",
  "name": "Apple",
- "outlook": "Neutral",
+ "outlook": "Positive",
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +1%; past 12 months: +25% (historical closes).",
+   "text": "Past 3 months: +2%; past 12 months: +27% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
-   "text": "Trades +10% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades +10% vs its 200-day average and -4% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "news",
-   "text": "Apple eyes AI advancements, smart glasses in 2027",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/apple-eyes-ai-advancements-smart-glasses-in-2027/ar-AA2kdjmK?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-20T01:49:02+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "What Could Send Apple Stock Higher?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/could-send-apple-stock-higher-135012343.html",
-   "publishedAt": "2026-12-13T01:49:02+00:00"
+   "text": "AAPL stock heads for 4th year of gains: Yorkville Ives calls Apple a toll collector on the AI highway, sees 17% upside",
+   "sourceUrl": "https://www.msn.com/en-in/news/other/aapl-stock-heads-for-4th-year-of-gains-yorkville-ives-calls-apple-a-toll-collector-on-the-ai-highway-sees-17-upside/ar-AA2keSqP?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-05T01:43:39+00:00"
   },
   {
    "kind": "news",
    "text": "Apple stock: Why Yorkville Ives backs stock to hit $400",
-   "sourceUrl": "https://www.msn.com/en-us/money/technology/apple-stock-why-yorkville-ives-backs-stock-to-hit-400/ar-AA2kdIWL?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-18T01:49:02+00:00"
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/apple-stock-why-yorkville-ives-backs-stock-to-hit-400/ar-AA2kdIWL?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-24T01:43:39+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "How Apple\u2019s stock earned the title of 'super' staple within your portfolio, according to an analyst",
+   "sourceUrl": "https://www.msn.com/en-us/money/general/how-apple-s-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst/ar-AA2j3AeO?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-07T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.07890723327855076,
-  "p50": 0.23224909840905528,
+  "p50": 0.23271681474207906,
   "p95": 0.6709161387357692,
   "min": -0.3017231649837372,
   "max": 1.2015402862477123,
-  "windows": 1503
+  "windows": 1504
  },
- "asOf": "2026-12-24T01:49:03+00:00",
- "priceAsOf": "2026-12-22",
+ "asOf": "2026-12-25T01:43:39+00:00",
+ "priceAsOf": "2026-12-23",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

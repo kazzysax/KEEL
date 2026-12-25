@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +25% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +26% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "price",
-   "text": "Trades +1% vs its 200-day average and -11% from its 52-week high.",
+   "text": "Trades +2% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-22"
+   "publishedAt": "2026-12-23"
   },
   {
    "kind": "news",
-   "text": "Shoppers take to downtown Johnson City businesses for last-minute gifts",
-   "sourceUrl": "https://www.wjhl.com/news/local/shoppers-take-to-downtown-johnson-city-businesses-for-last-minute-gifts/",
-   "publishedAt": "2026-12-23T20:49:05+00:00"
+   "text": "Johnson & Johnson (JNJ) dips more than broader market: What you should know",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/johnson-johnson-jnj-dips-more-than-broader-market-what-you-should-know/ar-AA2jj54d?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-10T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson Controls (JCI) Stock Looks Fairly Priced Despite Record Backlog",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-controls-jci-stock-looks-010917699.html",
-   "publishedAt": "2026-12-23T01:49:05+00:00"
+   "text": "Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian\u2019s Stroke Miss: Take Profits, or Buy More?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-22-6-2026-064924669.html",
+   "publishedAt": "2026-12-20T01:43:41+00:00"
   },
   {
    "kind": "news",
-   "text": "What Is Johnson & Johnson (JNJ) Betting On With Its $1.1 Billion AI Cancer Deal?",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-betting-1-211306325.html",
-   "publishedAt": "2026-12-23T01:49:05+00:00"
+   "text": "Johnson & Johnson (JNJ) Stock May Be 28% Undervalued As TREMFYA Data Impresses",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-may-091145136.html",
+   "publishedAt": "2026-10-13T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.08583528242645344,
-  "p50": 0.08623024659186074,
+  "p50": 0.08634677156157133,
   "p95": 0.5640877709727279,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1503
+  "windows": 1504
  },
- "asOf": "2026-12-24T01:49:05+00:00",
- "priceAsOf": "2026-12-22",
+ "asOf": "2026-12-25T01:43:41+00:00",
+ "priceAsOf": "2026-12-23",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
