@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +26% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +27% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-23"
+   "publishedAt": "2026-12-24"
   },
   {
    "kind": "price",
    "text": "Trades +2% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-23"
+   "publishedAt": "2026-12-24"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson (JNJ) dips more than broader market: What you should know",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/johnson-johnson-jnj-dips-more-than-broader-market-what-you-should-know/ar-AA2jj54d?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-10T00:00:00+00:00"
+   "text": "Johnson & Johnson (JNJ) Could Be 8% Overvalued Following Fresh Pipeline Updates",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-8-151147153.html",
+   "publishedAt": "2026-12-16T01:40:30+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian\u2019s Stroke Miss: Take Profits, or Buy More?",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-22-6-2026-064924669.html",
-   "publishedAt": "2026-12-20T01:43:41+00:00"
+   "text": "Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is Worth Less Than $3,000 Today",
+   "sourceUrl": "https://247wallst.com/investing/2026/12/20/did-johnson-johnson-beat-the-sp-500-over-a-decade-1000-from-2016-is-worth-less-than-3000-today/",
+   "publishedAt": "2026-12-21T01:40:30+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Stock May Be 28% Undervalued As TREMFYA Data Impresses",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-may-091145136.html",
-   "publishedAt": "2026-10-13T00:00:00+00:00"
+   "text": "Johnson & Johnson Is Up 21% in a Year. Morgan Stanley Sees Another 21%",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-21-morgan-stanley-190737817.html",
+   "publishedAt": "2026-12-17T01:40:30+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5640877709727279,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1504
+  "windows": 1505
  },
- "asOf": "2026-12-25T01:43:41+00:00",
- "priceAsOf": "2026-12-23",
+ "asOf": "2026-12-26T01:40:30+00:00",
+ "priceAsOf": "2026-12-24",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

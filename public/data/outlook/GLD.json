@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -15%; past 12 months: -19% (historical closes).",
+   "text": "Past 3 months: -15%; past 12 months: -20% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-23"
+   "publishedAt": "2026-12-24"
   },
   {
    "kind": "price",
    "text": "Trades -15% vs its 200-day average and -33% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-23"
+   "publishedAt": "2026-12-24"
   },
   {
    "kind": "news",
    "text": "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year",
    "sourceUrl": "https://www.msn.com/en-in/news/other/gold-price-outlook-2027-rangebound-baseline-or-20-surge-heres-what-wgc-predicts-for-investors-next-year/ar-AA2k8cEQ?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-23T01:43:42+00:00"
+   "publishedAt": "2026-12-23T01:40:32+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts' views",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-price-forecast-yellow-metal-rates-log-2nd-weekly-fall-what-investors-can-expect-in-new-year-2027-experts-views/ar-AA2jXQvn?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-21T01:43:42+00:00"
+   "text": "Gold silver price today: Both metals turn cheaper, check latest rates on December 22",
+   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-silver-price-today-both-metals-turn-cheaper-check-latest-rates-on-december-22/ar-AA2k6afu?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-23T01:40:32+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price prediction: 24K gold in India may average \u20b91.38 lakh in 2027 and rise to \u20b91.74 lakh by 2030",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-price-prediction-24k-gold-in-india-may-average-138-lakh-in-2027-and-rise-to-174-lakh-by-2030/ar-AA2jscXQ?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-14T01:43:42+00:00"
+   "text": "Experts are Not Optimistic About Gold Price in 2027. Here\u2019s Why",
+   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/experts-not-optimistic-gold-price-124244836.html",
+   "publishedAt": "2026-12-21T01:40:32+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07819887382985524,
-  "p50": 0.12436052683443011,
+  "p5": -0.07869391408907311,
+  "p50": 0.124137072902756,
   "p95": 0.5848514191596321,
-  "min": -0.18842322062968186,
+  "min": -0.19630598910031727,
   "max": 0.9548598237884027,
-  "windows": 1504
+  "windows": 1505
  },
- "asOf": "2026-12-25T01:43:42+00:00",
- "priceAsOf": "2026-12-23",
+ "asOf": "2026-12-26T01:40:32+00:00",
+ "priceAsOf": "2026-12-24",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

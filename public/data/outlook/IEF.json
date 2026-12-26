@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +2%; past 12 months: -3% (historical closes).",
+   "text": "Past 3 months: +1%; past 12 months: -3% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-23"
+   "publishedAt": "2026-12-24"
   },
   {
    "kind": "price",
    "text": "Trades -1% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-23"
+   "publishedAt": "2026-12-24"
   },
   {
    "kind": "news",
-   "text": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdl...",
-   "sourceUrl": "https://wtop.com/national/2026/12/average-us-30-year-mortgage-rate-inches-up-to-7-21-this-week-remaining-a-hurdle-for-homebuyers/",
-   "publishedAt": "2026-12-24T16:43:43+00:00"
+   "text": "Retirees weigh 10-year US treasuries at 5% yield",
+   "sourceUrl": "https://www.msn.com/en-xl/money/general/10-year-us-treasury-yields-near-5-retirees-weigh-investment-timing/ar-AA2gnPim?ocid=BingNewsVerp",
+   "publishedAt": "2026-10-30T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As...",
-   "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/weekly-bond-spread-sticky-inflation-002228363.html",
-   "publishedAt": "2026-12-25T00:43:43+00:00"
+   "text": "US Treasuries slip as yield curve steepens on data",
+   "sourceUrl": "https://cryptobriefing.com/us-treasuries-slip-as-yield-curve-steepens-on-data/",
+   "publishedAt": "2026-12-17T01:40:33+00:00"
   },
   {
    "kind": "news",
-   "text": "BNY DCF Analysis: Intrinsic Value $108 vs Price $140",
-   "sourceUrl": "https://www.gurufocus.com/news/9267392/bny-dcf-analysis-intrinsic-value-108-vs-price-140",
-   "publishedAt": "2026-12-22T01:43:43+00:00"
+   "text": "Dad Is 71 and Wants to Sell Every Stock, Put His $1.1 Million in 10-Year Treasuries Now That the Yield Is Above 5% and Live on the Interest. Is It a Crazy Idea?",
+   "sourceUrl": "https://247wallst.com/personal-finance/2026/10/18/dad-is-71-and-wants-to-sell-every-stock-put-his-1-1-million-in-10-year-treasuries-now-that-the-yield-is-above-5-and-live-on-the-interest-is-it-a-crazy-idea/",
+   "publishedAt": "2026-10-18T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.13551996194849103,
-  "p50": -0.017402658055282627,
+  "p50": -0.017570080670607613,
   "p95": 0.08112693489894696,
   "min": -0.18228717258502647,
   "max": 0.12187064774468692,
-  "windows": 1504
+  "windows": 1505
  },
- "asOf": "2026-12-25T01:43:43+00:00",
- "priceAsOf": "2026-12-23",
+ "asOf": "2026-12-26T01:40:33+00:00",
+ "priceAsOf": "2026-12-24",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
