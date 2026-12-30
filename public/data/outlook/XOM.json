@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "Chevron vs. Exxon Mobil: The Better Energy Stock for the Next 5 Years",
-   "sourceUrl": "https://247wallst.com/investing/2026/08/20/chevron-vs-exxon-mobil-the-better-energy-stock-for-the-next-5-years/",
-   "publishedAt": "2026-08-20T00:00:00+00:00"
+   "text": "Top Performing Income Stocks",
+   "sourceUrl": "https://www.benzinga.com/money/best-income-stocks",
+   "publishedAt": "2026-12-24T02:10:06+00:00"
   },
   {
    "kind": "news",
-   "text": "Exxon Mobil Has Beaten the S&P 500 by More Than $1,000 Per $1,000 Invested Over Five Years, Even After Falling More Than 8% Since October",
-   "sourceUrl": "https://247wallst.com/investing/2026/12/17/exxon-mobil-has-beaten-the-sp-500-by-more-than-1000-per-1000-invested-over-five-years-even-after-falling-more-than-8-since-october/",
-   "publishedAt": "2026-12-18T03:57:28+00:00"
+   "text": "Trump on $80 Oil: It\u2019s \u201cA Small Price to Pay.\u201d Exxon\u2019s War Premium Is Fading",
+   "sourceUrl": "https://finance.yahoo.com/energy/articles/trump-80-oil-small-price-123654367.html",
+   "publishedAt": "2026-12-29T12:10:06+00:00"
   },
   {
    "kind": "news",
-   "text": "Exxon Mobil Holdings (XOM) Stock Moves -1.50%: What You Should Know",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-stock-214505303.html",
-   "publishedAt": "2026-12-10T00:00:00+00:00"
+   "text": "Stocks Shake Off Most of a Cuba-Driven Drop as Semiconductors Reverse Higher",
+   "sourceUrl": "https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher",
+   "publishedAt": "2026-12-29T02:10:06+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 1.1851240958603309,
   "windows": 1506
  },
- "asOf": "2026-12-29T03:57:28+00:00",
+ "asOf": "2026-12-30T02:10:06+00:00",
  "priceAsOf": "2026-12-28",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

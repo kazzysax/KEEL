@@ -14,6 +14,14 @@
  ],
  "events": [
   {
+   "at": "2026-12-30T02:10:08+00:00",
+   "agent": "keel-outlook",
+   "type": "daily-run",
+   "summary": "Daily outlook for 13 assets: 3 positive, 5 neutral, 5 cautious. Prices to 2026-12-28",
+   "reportHash": "0x17502fdbee5671664f5c24f6b031a788d7dd10cbd2c9006cb43990093f49e7d3",
+   "seconds": 6.4
+  },
+  {
    "at": "2026-12-29T03:57:31+00:00",
    "agent": "keel-outlook",
    "type": "daily-run",

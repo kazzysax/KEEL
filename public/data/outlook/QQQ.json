@@ -23,21 +23,21 @@
   },
   {
    "kind": "news",
-   "text": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/2-tailwinds-could-help-anthropic-182500306.html",
-   "publishedAt": "2026-12-24T03:57:29+00:00"
+   "text": "Harvest NVIDIA Enhanced High Income Shares ETF USD (NVHE.U:CA) Price, Quote,...",
+   "sourceUrl": "https://seekingalpha.com/symbol/NVHE.U:CA",
+   "publishedAt": "2026-12-29T02:10:07+00:00"
   },
   {
    "kind": "news",
    "text": "Anthropic Nasdaq-100 Addition Forces ETF Share Purchases",
    "sourceUrl": "https://ijr.com/discover/anthropic-joins-nasdaq-100-etfs-expected-to-buy-billions-3851d6f8",
-   "publishedAt": "2026-12-25T03:57:29+00:00"
+   "publishedAt": "2026-12-25T02:10:07+00:00"
   },
   {
    "kind": "news",
-   "text": "Stock market today: Dow, S&P 500 and Nasdaq 100 futures rise ahead of PCE inflation data \u2014 SPCX, ANT, KODK in focus (updated)",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-s-p-500-and-nasdaq-100-futures-rise-ahead-of-pce-inflation-data-spcx-ant-kodk-in-focus-updated/ar-AA2kcjkJ?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-24T03:57:29+00:00"
+   "text": "Innovator US Equity Accelerated ETF - Quarterly (XDSQ) Price, Quote, News &...",
+   "sourceUrl": "https://seekingalpha.com/symbol/XDSQ",
+   "publishedAt": "2026-12-28T02:10:07+00:00"
   }
  ],
  "historical12m": {
@@ -48,7 +48,7 @@
   "max": 0.9043423510863611,
   "windows": 1506
  },
- "asOf": "2026-12-29T03:57:29+00:00",
+ "asOf": "2026-12-30T02:10:07+00:00",
  "priceAsOf": "2026-12-28",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

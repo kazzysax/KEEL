@@ -17,9 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "US 20-year Treasury auction shows softer demand",
-   "sourceUrl": "https://www.msn.com/en-us/money/economy/us-20-year-treasury-auction-shows-softer-demand/ar-AA2fGYHf?ocid=BingNewsVerp",
-   "publishedAt": "2026-10-21T00:00:00+00:00"
+   "text": "Crude Oil Prices Dip on US-Iran Peace Hopes",
+   "sourceUrl": "https://finance.yahoo.com/energy/articles/crude-oil-prices-dip-us-162840609.html",
+   "publishedAt": "2026-12-29T02:10:08+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "BetaPro -3x US Treasury 20+ Yr Dly Lev Br Alt ETF (STLT:CA) Price, Quote, News &...",
+   "sourceUrl": "https://seekingalpha.com/symbol/STLT:CA",
+   "publishedAt": "2026-12-29T02:10:08+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "TBT Declares $0.3945 Monthly Dividend; Ex-Date Dec 23",
+   "sourceUrl": "https://www.gurufocus.com/news/9269261/tbt-declares-03945-monthly-dividend-exdate-dec-23",
+   "publishedAt": "2026-12-24T02:10:08+00:00"
   }
  ],
  "historical12m": {
@@ -30,7 +42,7 @@
   "max": 0.1829550567318068,
   "windows": 1506
  },
- "asOf": "2026-12-29T03:57:31+00:00",
+ "asOf": "2026-12-30T02:10:08+00:00",
  "priceAsOf": "2026-12-28",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."

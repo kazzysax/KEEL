@@ -17,21 +17,21 @@
   },
   {
    "kind": "news",
-   "text": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-just-lost-320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/ar-AA2iWn8R?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-05T00:00:00+00:00"
+   "text": "Microsoft fell by 10% in 3 months: Wells Fargo expects 60% growth from here",
+   "sourceUrl": "https://www.msn.com/en-us/money/other/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/ar-AA2kxMbR?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-17T02:10:04+00:00"
   },
   {
    "kind": "news",
-   "text": "Will Microsoft Stock Recover? Its Bounces Say Wait",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-recover-bounces-wait-173018274.html",
-   "publishedAt": "2026-12-22T03:57:27+00:00"
+   "text": "Microsoft stock is now down for 2026. Here's where I stand on it.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/microsoft-stock-is-now-down-for-2026-heres-where-i-stand-on-it/ar-AA2iEwNR?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-02T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/play-msft-stock-microsoft-faces-114308437.html",
-   "publishedAt": "2026-12-16T03:57:27+00:00"
+   "text": "Will dividends and buybacks keep Microsoft stock appealing amid capex?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/will-dividends-and-buybacks-keep-microsoft-stock-appealing-amid-capex/ar-AA2ktJo7?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-29T02:10:04+00:00"
   }
  ],
  "historical12m": {
@@ -42,7 +42,7 @@
   "max": 0.7731916500710374,
   "windows": 1506
  },
- "asOf": "2026-12-29T03:57:27+00:00",
+ "asOf": "2026-12-30T02:10:04+00:00",
  "priceAsOf": "2026-12-28",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
