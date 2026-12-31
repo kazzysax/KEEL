@@ -5,51 +5,51 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -8%; past 12 months: +9% (historical closes).",
+   "text": "Past 3 months: -9%; past 12 months: +9% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
-   "text": "Trades -1% vs its 200-day average and -11% from its 52-week high.",
+   "text": "Trades -2% vs its 200-day average and -11% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
    "text": "Recent volatility is high (37% annualised over 30 days).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "news",
-   "text": "Harvest NVIDIA Enhanced High Income Shares ETF USD (NVHE.U:CA) Price, Quote,...",
-   "sourceUrl": "https://seekingalpha.com/symbol/NVHE.U:CA",
-   "publishedAt": "2026-12-29T02:10:07+00:00"
+   "text": "Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100",
+   "sourceUrl": "https://www.msn.com/en-us/money/general/here-are-the-biggest-etf-holders-of-anthropic-as-it-joins-nasdaq-100/ar-AA2k2AAD?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-22T01:54:32+00:00"
   },
   {
    "kind": "news",
-   "text": "Anthropic Nasdaq-100 Addition Forces ETF Share Purchases",
-   "sourceUrl": "https://ijr.com/discover/anthropic-joins-nasdaq-100-etfs-expected-to-buy-billions-3851d6f8",
-   "publishedAt": "2026-12-25T02:10:07+00:00"
+   "text": "Own the S&P 500 and the Nasdaq-100? You might be taking more risk than you realize.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/own-the-s-p-500-and-the-nasdaq-100-you-might-be-taking-more-risk-than-you-realize/ar-AA2jHX6J?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-16T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Innovator US Equity Accelerated ETF - Quarterly (XDSQ) Price, Quote, News &...",
-   "sourceUrl": "https://seekingalpha.com/symbol/XDSQ",
-   "publishedAt": "2026-12-28T02:10:07+00:00"
+   "text": "Should You Buy the Invesco QQQ ETF With the Nasdaq-100 Plummeting? Here's What History Says.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/should-you-buy-the-invesco-qqq-etf-with-the-nasdaq-100-plummeting-heres-what-history-says/ar-AA2idll1?ocid=BingNewsVerp",
+   "publishedAt": "2026-11-25T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.23743903505652286,
-  "p50": 0.25121329477553234,
+  "p50": 0.2509688737197293,
   "p95": 0.5001759963460615,
   "min": -0.3475838939819028,
   "max": 0.9043423510863611,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:07+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:32+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

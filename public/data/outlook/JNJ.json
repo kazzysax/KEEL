@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -5%; past 12 months: +27% (historical closes).",
+   "text": "Past 3 months: -3%; past 12 months: +27% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
    "text": "Trades +3% vs its 200-day average and -9% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
+  },
+  {
+   "kind": "news",
+   "text": "What Is The Biggest Threat To Johnson & Johnson Stock?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/biggest-threat-johnson-johnson-stock-145130929.html",
+   "publishedAt": "2026-12-29T01:54:30+00:00"
   },
   {
    "kind": "news",
    "text": "Johnson & Johnson (JNJ) is a trending stock: Facts to know before betting on it",
    "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/johnson-johnson-jnj-is-google-trending-stock-facts-to-know-before-betting-on-it/ar-AA2jMGzd?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-18T02:10:06+00:00"
+   "publishedAt": "2026-12-18T01:54:30+00:00"
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Stock Could Be 47% Below Fair Value Despite Myeloma Trial Data",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-could-220950602.html",
-   "publishedAt": "2026-12-23T02:10:06+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Stock Slides as Market Rises: Facts to Know Before You Trade",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/johnson-johnson-jnj-stock-slides-as-market-rises-facts-to-know-before-you-trade/ar-AA2iz1Y1?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-30T00:00:00+00:00"
+   "text": "Pfizer at $29 or Johnson & Johnson at $268: Which Healthcare Stock Could Turn $1,000 Into More Money in 10 Years?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/pfizer-at-29-or-johnson-johnson-at-268-which-healthcare-stock-could-turn-1-000-into-more-money-in-10-years/ar-AA2j71rM?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-08T00:00:00+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5640877709727279,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:06+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:30+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

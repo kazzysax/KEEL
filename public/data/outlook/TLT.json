@@ -7,43 +7,37 @@
    "kind": "price",
    "text": "Past 3 months: +2%; past 12 months: -6% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
    "text": "Trades -3% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "news",
-   "text": "Crude Oil Prices Dip on US-Iran Peace Hopes",
-   "sourceUrl": "https://finance.yahoo.com/energy/articles/crude-oil-prices-dip-us-162840609.html",
-   "publishedAt": "2026-12-29T02:10:08+00:00"
+   "text": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
+   "sourceUrl": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
+   "publishedAt": "2026-12-18T01:54:33+00:00"
   },
   {
    "kind": "news",
-   "text": "BetaPro -3x US Treasury 20+ Yr Dly Lev Br Alt ETF (STLT:CA) Price, Quote, News &...",
-   "sourceUrl": "https://seekingalpha.com/symbol/STLT:CA",
-   "publishedAt": "2026-12-29T02:10:08+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "TBT Declares $0.3945 Monthly Dividend; Ex-Date Dec 23",
-   "sourceUrl": "https://www.gurufocus.com/news/9269261/tbt-declares-03945-monthly-dividend-exdate-dec-23",
-   "publishedAt": "2026-12-24T02:10:08+00:00"
+   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
+   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
+   "publishedAt": "2026-10-01T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.26491029232252117,
-  "p50": -0.06130342112563014,
+  "p50": -0.061360606383672356,
   "p95": 0.07869143349601582,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:08+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:33+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

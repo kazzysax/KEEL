@@ -7,43 +7,43 @@
    "kind": "price",
    "text": "Past 3 months: +2%; past 12 months: -3% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
-   "text": "Trades -1% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades -2% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "news",
-   "text": "A 5% 10-year Treasury yield reaches mortgages, car loans, and savings",
-   "sourceUrl": "https://qz.com/how-a-10-year-yield-above-5-hits-mortgages-car-loans-savings-cds",
-   "publishedAt": "2026-12-29T02:10:08+00:00"
+   "text": "Retirees weigh 10-year US treasuries at 5% yield",
+   "sourceUrl": "https://www.msn.com/en-xl/money/economy/retirees-weigh-10-year-us-treasuries-at-5-yield/ar-AA2gnPim?ocid=BingNewsVerp",
+   "publishedAt": "2026-10-30T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Bitcoin\u2019s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End...",
-   "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-could-drag-stocks-032852587.html",
-   "publishedAt": "2026-12-27T02:10:08+00:00"
+   "text": "US Treasuries slip as yield curve steepens on data",
+   "sourceUrl": "https://cryptobriefing.com/us-treasuries-slip-as-yield-curve-steepens-on-data/",
+   "publishedAt": "2026-12-16T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "US stocks move notably higher amid sharp pullback by oil prices",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-move-notably-higher-220337783.html",
-   "publishedAt": "2026-12-24T02:10:08+00:00"
+   "text": "Dad Is 71 and Wants to Sell Every Stock, Put His $1.1 Million in 10-Year Treasuries Now That the Yield Is Above 5% and Live on the Interest. Is It a Crazy Idea?",
+   "sourceUrl": "https://247wallst.com/personal-finance/2026/10/18/dad-is-71-and-wants-to-sell-every-stock-put-his-1-1-million-in-10-year-treasuries-now-that-the-yield-is-above-5-and-live-on-the-interest-is-it-a-crazy-idea/",
+   "publishedAt": "2026-10-18T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.13551996194849103,
-  "p50": -0.017570080670607613,
+  "p50": -0.017608869914807146,
   "p95": 0.08112693489894696,
   "min": -0.18228717258502647,
   "max": 0.12187064774468692,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:08+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:33+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

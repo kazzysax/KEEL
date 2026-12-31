@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -13%; past 12 months: -20% (historical closes).",
+   "text": "Past 3 months: -15%; past 12 months: -22% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
-   "text": "Trades -16% vs its 200-day average and -34% from its 52-week high.",
+   "text": "Trades -17% vs its 200-day average and -35% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "news",
-   "text": "Gold price forecast 2027: Prices could rebound over 20%, Wall Street predicts a $5,000 rally",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-price-forecast-2027-prices-could-rebound-over-20-wall-street-predicts-a-5000-rally/ar-AA2kpG21?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-28T02:10:07+00:00"
+   "text": "Gold Price Today on December 30, 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-30-110857560.html",
+   "publishedAt": "2026-12-30T10:54:32+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold Could Rally Again In 2027\u2014But Probably Won\u2019t Reach All-Time Highs",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/gold-could-rally-again-in-2027-but-probably-won-t-reach-all-time-highs/ar-AA2kxFfV?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-17T02:10:07+00:00"
+   "text": "Eldorado Gold (TSX:ELD) Stock Gets Fair Value Trim As Analysts Turn More...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/eldorado-gold-tsx-eld-stock-011040998.html",
+   "publishedAt": "2026-12-31T01:10:32+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price prediction: Yellow metal continues its weak trend | Can it fall below \u20b91,21,000 per 10 gm? Forecast by expert",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-price-prediction-yellow-metal-continues-its-weak-trend-can-it-fall-below-121000-per-10-gm-forecast-by-expert/ar-AA2k1HSV?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-22T02:10:07+00:00"
+   "text": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed...",
+   "sourceUrl": "https://www.fxempire.com/forecasts/article/gold-news-gold-price-struggles-with-firm-yields-and-dollar-as-traders-await-fed-minutes-1656631",
+   "publishedAt": "2026-12-30T16:54:32+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07895915417636135,
-  "p50": 0.124137072902756,
+  "p5": -0.07912116583334128,
+  "p50": 0.12392112504126307,
   "p95": 0.5848514191596321,
-  "min": -0.2012720732558203,
+  "min": -0.22196094007675604,
   "max": 0.9548598237884027,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:07+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:32+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

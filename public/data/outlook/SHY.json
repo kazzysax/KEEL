@@ -7,13 +7,13 @@
    "kind": "price",
    "text": "Past 3 months: +0%; past 12 months: +1% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
    "text": "Trades -0% vs its 200-day average and -1% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "news",
@@ -29,21 +29,21 @@
   },
   {
    "kind": "news",
-   "text": "Ultra-Short-Term Bond ETFs Have Attracted $75 Billion of Investor Money in October. Are They a Good Choice for Your Cash?",
-   "sourceUrl": "https://www.fool.com/investing/2026/11/03/ultra-short-term-bond-etfs-have-attracted-75-billi/",
-   "publishedAt": "2026-11-03T00:00:00+00:00"
+   "text": "1NVEST ICE US Treasury Short Bond Index STANLIB Feeder ETF ()",
+   "sourceUrl": "https://www.moneyweb.co.za/tools-and-data/click-a-unit-trust/ETFUSD/",
+   "publishedAt": "2026-09-30T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.03966362331860984,
-  "p50": 0.022860080363951152,
+  "p50": 0.022770513664394754,
   "p95": 0.056796477849286875,
   "min": -0.0537058890793799,
   "max": 0.06956487375048614,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:07+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:32+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +14%; past 12 months: +21% (historical closes).",
+   "text": "Past 3 months: +14%; past 12 months: +22% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "price",
    "text": "Trades +7% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-28"
+   "publishedAt": "2026-12-29"
   },
   {
    "kind": "news",
-   "text": "COST Stock Price, Guru Trades & News | Costco Wholesale Corp - GuruFocus",
-   "sourceUrl": "https://www.gurufocus.com/stock/COST/summary",
-   "publishedAt": "2026-12-24T02:10:05+00:00"
+   "text": "COST Stock Investors \u2014 And Costco Shoppers \u2014 Get a Surprise From Tariff Refunds",
+   "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/cost-stock-investors-costco-shoppers-210711668.html",
+   "publishedAt": "2026-12-28T01:54:29+00:00"
   },
   {
    "kind": "news",
-   "text": "Costco's Christmas Eve Hours Are Different This Year\u2014What to Know",
-   "sourceUrl": "https://shopping.yahoo.com/general/articles/costcos-christmas-eve-hours-different-181400440.html",
-   "publishedAt": "2026-12-24T02:10:05+00:00"
+   "text": "Investors heavily search Costco Wholesale Corporation (COST): Here is what you need to know",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/investors-heavily-search-costco-wholesale-corporation-cost-here-is-what-you-need-to-know/ar-AA2kxQ7U?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-30T01:54:29+00:00"
   },
   {
    "kind": "news",
-   "text": "Costco Now Has the \u201810/10\u2019 Product That Sold Out at Trader Joe\u2019s",
-   "sourceUrl": "https://www.allrecipes.com/costco-mango-sticky-rice-12406566",
-   "publishedAt": "2026-12-25T02:10:05+00:00"
+   "text": "Costco\u2019s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-hot-dog-combo-still-162734232.html",
+   "publishedAt": "2026-12-22T01:54:29+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.6610161498291185,
   "min": -0.1967779267526213,
   "max": 0.7517844965197293,
-  "windows": 1506
+  "windows": 1507
  },
- "asOf": "2026-12-30T02:10:05+00:00",
- "priceAsOf": "2026-12-28",
+ "asOf": "2026-12-31T01:54:29+00:00",
+ "priceAsOf": "2026-12-29",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
