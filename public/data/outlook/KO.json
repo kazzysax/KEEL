@@ -5,21 +5,21 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +9%; past 12 months: +38% (historical closes).",
+   "text": "Past 3 months: +9%; past 12 months: +37% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "price",
-   "text": "Trades +11% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades +10% vs its 200-day average and -5% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "news",
    "text": "CocaCola Company (The) (KO) Is a Trending Stock: Facts to Know Before Betting on It",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/cocacola-company-the-ko-is-a-trending-stock-facts-to-know-before-betting-on-it/ar-AA2kCajL?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-19T01:54:30+00:00"
+   "sourceUrl": "https://www.msn.com/en-us/money/general/cocacola-company-the-ko-is-a-trending-stock-facts-to-know-before-betting-on-it/ar-AA2kCajL?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-31T02:04:45+00:00"
   },
   {
    "kind": "news",
@@ -29,21 +29,21 @@
   },
   {
    "kind": "news",
-   "text": "Better dividend stock to buy before the end of the year with $1,000: Coca-Cola or Realty Income?",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/better-dividend-stock-to-buy-before-the-end-of-the-year-with-1-000-coca-cola-or-realty-income/ar-AA2k5GMw?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-23T01:54:30+00:00"
+   "text": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/nike-vs-coca-cola-which-dividend-stock-is-the-better-buy-over-the-next-5-years/ar-AA2jgCaN?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-10T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.042607687308114595,
-  "p50": 0.12934987757429206,
-  "p95": 0.3438434725021675,
+  "p50": 0.12939030604499213,
+  "p95": 0.3439718704679757,
   "min": -0.15396303665947697,
   "max": 0.4469137429921173,
-  "windows": 1507
+  "windows": 1508
  },
- "asOf": "2026-12-31T01:54:30+00:00",
- "priceAsOf": "2026-12-29",
+ "asOf": "2027-01-01T02:04:45+00:00",
+ "priceAsOf": "2026-12-30",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

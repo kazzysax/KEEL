@@ -5,21 +5,21 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +2%; past 12 months: -6% (historical closes).",
+   "text": "Past 3 months: +2%; past 12 months: -7% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "price",
-   "text": "Trades -3% vs its 200-day average and -10% from its 52-week high.",
+   "text": "Trades -4% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "news",
    "text": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
    "sourceUrl": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
-   "publishedAt": "2026-12-18T01:54:33+00:00"
+   "publishedAt": "2026-12-17T00:00:00+00:00"
   },
   {
    "kind": "news",
@@ -34,10 +34,10 @@
   "p95": 0.07869143349601582,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1507
+  "windows": 1508
  },
- "asOf": "2026-12-31T01:54:33+00:00",
- "priceAsOf": "2026-12-29",
+ "asOf": "2027-01-01T02:04:48+00:00",
+ "priceAsOf": "2026-12-30",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

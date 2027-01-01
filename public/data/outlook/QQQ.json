@@ -5,27 +5,27 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -9%; past 12 months: +9% (historical closes).",
+   "text": "Past 3 months: -9%; past 12 months: +8% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "price",
-   "text": "Trades -2% vs its 200-day average and -11% from its 52-week high.",
+   "text": "Trades -3% vs its 200-day average and -12% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "price",
-   "text": "Recent volatility is high (37% annualised over 30 days).",
+   "text": "Recent volatility is high (36% annualised over 30 days).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-29"
+   "publishedAt": "2026-12-30"
   },
   {
    "kind": "news",
-   "text": "Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/here-are-the-biggest-etf-holders-of-anthropic-as-it-joins-nasdaq-100/ar-AA2k2AAD?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-22T01:54:32+00:00"
+   "text": "The most overlooked risk in the Nasdaq-100 has nothing to do with technology stocks",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/the-most-overlooked-risk-in-the-nasdaq-100-has-nothing-to-do-with-technology-stocks/ar-AA2jQIa0?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-19T02:04:46+00:00"
   },
   {
    "kind": "news",
@@ -35,9 +35,9 @@
   },
   {
    "kind": "news",
-   "text": "Should You Buy the Invesco QQQ ETF With the Nasdaq-100 Plummeting? Here's What History Says.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/should-you-buy-the-invesco-qqq-etf-with-the-nasdaq-100-plummeting-heres-what-history-says/ar-AA2idll1?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-25T00:00:00+00:00"
+   "text": "Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100",
+   "sourceUrl": "https://www.msn.com/en-us/money/general/here-are-the-biggest-etf-holders-of-anthropic-as-it-joins-nasdaq-100/ar-AA2k2AAD?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-22T02:04:46+00:00"
   }
  ],
  "historical12m": {
@@ -46,10 +46,10 @@
   "p95": 0.5001759963460615,
   "min": -0.3475838939819028,
   "max": 0.9043423510863611,
-  "windows": 1507
+  "windows": 1508
  },
- "asOf": "2026-12-31T01:54:32+00:00",
- "priceAsOf": "2026-12-29",
+ "asOf": "2027-01-01T02:04:46+00:00",
+ "priceAsOf": "2026-12-30",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
