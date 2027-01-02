@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -15%; past 12 months: -19% (historical closes).",
+   "text": "Past 3 months: -15%; past 12 months: -18% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades -17% vs its 200-day average and -35% from its 52-week high.",
+   "text": "Trades -16% vs its 200-day average and -34% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "Gold price prediction 2027: 20% rally or 15% fall? World Gold Council reveals three scenarios",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-price-prediction-2027-20-rally-or-15-fall-world-gold-council-reveals-three-scenarios/ar-AA2kDQJt?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-09T02:04:47+00:00"
+   "text": "Gold Price Today on December 28, 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-28-110950626.html",
+   "publishedAt": "2026-12-28T02:11:07+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold price outlook: Keep buying in small amounts whenever prices dip; gold could yield substantial returns by 2027",
-   "sourceUrl": "https://www.msn.com/en-in/money/investment/gold-price-outlook-keep-buying-in-small-amounts-whenever-prices-dip-gold-could-yield-substantial-returns-by-2027/ar-AA2kFo5u?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-15T02:04:47+00:00"
+   "text": "BMO Junior Gold Index ETF (ZJG:CA) Price, Quote, News & Analysis | Seeking Alpha",
+   "sourceUrl": "https://seekingalpha.com/symbol/ZJG:CA",
+   "publishedAt": "2026-12-31T02:11:07+00:00"
   },
   {
    "kind": "news",
-   "text": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts",
-   "sourceUrl": "https://www.msn.com/en-in/news/other/gold-vs-silver-price-prediction-2027-which-precious-metal-to-buy-for-higher-returns-rate-forecast-by-experts/ar-AA2kwcgG?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-30T02:04:47+00:00"
+   "text": "Ninepoint Gold and Precious Minerals Fund ETF Srs (GLDE:CA) Price, Quote, News &...",
+   "sourceUrl": "https://seekingalpha.com/symbol/GLDE:CA",
+   "publishedAt": "2026-12-31T02:11:07+00:00"
   }
  ],
  "historical12m": {
-  "p5": -0.07958595058664475,
-  "p50": 0.12392112504126307,
+  "p5": -0.08062478323445021,
+  "p50": 0.12271030831250829,
   "p95": 0.5848514191596321,
   "min": -0.22196094007675604,
   "max": 0.9548598237884027,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:47+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:07+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

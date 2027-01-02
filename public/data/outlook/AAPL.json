@@ -5,33 +5,33 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +2%; past 12 months: +25% (historical closes).",
+   "text": "Past 3 months: +2%; past 12 months: +24% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades +8% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades +7% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "Apple Stock (AAPL) Slips amid Reports of Hackers Focusing on iOS Exploits",
-   "sourceUrl": "https://www.tipranks.com/news/apple-stock-aapl-slips-amid-reports-of-hackers-focusing-on-ios-exploits",
-   "publishedAt": "2026-12-31T17:07:00+00:00"
+   "text": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+   "sourceUrl": "https://finance.yahoo.com/markets/options/articles/apple-stock-treading-water-aapl-172944165.html",
+   "publishedAt": "2027-01-01T17:29:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Should You Buy Apple (AAPL) Stock?",
-   "sourceUrl": "https://money.usnews.com/investing/articles/pros-and-cons-to-buying-apple-aapl-stock",
-   "publishedAt": "2026-12-11T00:00:00+00:00"
+   "text": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-beating-p-500-151244714.html",
+   "publishedAt": "2027-01-01T15:13:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
-   "sourceUrl": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
-   "publishedAt": "2026-12-23T02:04:43+00:00"
+   "text": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+   "sourceUrl": "https://www.msn.com/en-us/money/technology/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/ar-AA2iVeVa",
+   "publishedAt": "2026-12-05T12:30:02+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.6709161387357692,
   "min": -0.3017231649837372,
   "max": 1.2015402862477123,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:43+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:04+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

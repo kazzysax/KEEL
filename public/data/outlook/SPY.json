@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -4%; past 12 months: +7% (historical closes).",
+   "text": "Past 3 months: -5%; past 12 months: +6% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades -1% vs its 200-day average and -6% from its 52-week high.",
+   "text": "Trades -2% vs its 200-day average and -7% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "Is The Stock Market Open On New Year\u2019s Eve? Here Are NYSE, Nasdaq Trading Hours ...",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-open-eve-nyse-012128103.html",
-   "publishedAt": "2026-12-31T02:04:46+00:00"
+   "text": "This S&P 500 ETF has an underrated buy-the-dip strategy that most investors don't know exists",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/this-s-p-500-etf-has-an-underrated-buy-the-dip-strategy-that-most-investors-dont-know-exists/ar-AA2jEukl?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-16T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Market Today: Stocks End 2026 Up 6% as 10-Year Yield Hits 5.2%",
-   "sourceUrl": "https://www.gurufocus.com/news/9277140/market-today-stocks-end-2026-up-6-as-10year-yield-hits-52",
-   "publishedAt": "2026-12-31T22:04:46+00:00"
+   "text": "Stock market today: Dow Jones, S&P 500, Nasdaq 100 futures fall after Fed minutes hint at further rate hikes \u2014 FCX, NET, CAI in focus (updated)",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-jones-s-p-500-nasdaq-100-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus-updated/ar-AA2kG0g3?ocid=BingNewsVerp",
+   "publishedAt": "2027-01-01T02:11:06+00:00"
   },
   {
    "kind": "news",
-   "text": "S&P 500 Slides 1% as Copper Soars, Oil Jumps: Stock Market Today - Microsoft...",
-   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
-   "publishedAt": "2026-12-31T18:04:46+00:00"
+   "text": "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027",
+   "sourceUrl": "https://247wallst.com/investing/etf/2026/12/31/these-2-sp-500-etfs-could-be-better-buys-than-voo-heading-into-2027/",
+   "publishedAt": "2027-01-01T02:11:06+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.12499192841544915,
-  "p50": 0.18131091556475587,
+  "p50": 0.180620080059968,
   "p95": 0.4041348536071683,
   "min": -0.19732690669469255,
   "max": 0.7750444604115636,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:46+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:06+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

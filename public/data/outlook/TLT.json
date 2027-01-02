@@ -5,39 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +2%; past 12 months: -7% (historical closes).",
+   "text": "Past 3 months: +0%; past 12 months: -8% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades -4% vs its 200-day average and -10% from its 52-week high.",
+   "text": "Trades -5% vs its 200-day average and -12% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
-   "sourceUrl": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
-   "publishedAt": "2026-12-17T00:00:00+00:00"
+   "text": "T Rowe Price US Treasury Long-Term Index Fund (PRULX) Stock Price, Quote, News &...",
+   "sourceUrl": "https://seekingalpha.com/symbol/PRULX",
+   "publishedAt": "2026-12-31T02:11:08+00:00"
   },
   {
    "kind": "news",
-   "text": "Treasuries Surge as France\u2019s Fiscal Woes Boost Haven Demand",
-   "sourceUrl": "https://www.livemint.com/market/treasuries-surge-as-france-s-fiscal-woes-boost-haven-demand-11790882315885.html",
-   "publishedAt": "2026-10-01T00:00:00+00:00"
+   "text": "Oil prices rise 6% \u2014 hitting $89 a barrel as Trump weighs more strikes in Iran",
+   "sourceUrl": "https://finance.yahoo.com/energy/articles/oil-prices-rise-6-hitting-162956559.html",
+   "publishedAt": "2027-01-01T02:11:08+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "JPMorgan BetaBuilders US Treasury Bond 20+ Yr ETF (BBLB) Price, Quote, News &...",
+   "sourceUrl": "https://seekingalpha.com/symbol/BBLB",
+   "publishedAt": "2026-12-31T02:11:08+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.26491029232252117,
-  "p50": -0.061360606383672356,
+  "p50": -0.0616139719634492,
   "p95": 0.07869143349601582,
   "min": -0.36207801740736567,
   "max": 0.1829550567318068,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:48+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:08+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

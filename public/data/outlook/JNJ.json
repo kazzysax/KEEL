@@ -5,21 +5,15 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -3%; past 12 months: +26% (historical closes).",
+   "text": "Past 3 months: -1%; past 12 months: +26% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
    "text": "Trades +2% vs its 200-day average and -10% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
-  },
-  {
-   "kind": "news",
-   "text": "Is JNJ Stock Safe Enough To Act Like A Bond?",
-   "sourceUrl": "https://www.forbes.com/sites/greatspeculations/2026/12/30/is-jnj-stock-safe-enough-to-act-like-a-bond/",
-   "publishedAt": "2026-12-31T02:04:45+00:00"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
@@ -29,9 +23,15 @@
   },
   {
    "kind": "news",
-   "text": "Johnson & Johnson (JNJ) Stock Could Be 47% Below Fair Value Despite Myeloma Trial Data",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-could-220950602.html",
-   "publishedAt": "2026-12-23T02:04:45+00:00"
+   "text": "Is JNJ Stock Safe Enough To Act Like A Bond?",
+   "sourceUrl": "https://www.forbes.com/sites/greatspeculations/2026/12/30/is-jnj-stock-safe-enough-to-act-like-a-bond/",
+   "publishedAt": "2026-12-31T02:11:06+00:00"
+  },
+  {
+   "kind": "news",
+   "text": "What Is The Biggest Threat To Johnson & Johnson Stock?",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/biggest-threat-johnson-johnson-stock-145130929.html",
+   "publishedAt": "2026-12-29T02:11:06+00:00"
   }
  ],
  "historical12m": {
@@ -40,10 +40,10 @@
   "p95": 0.5640877709727279,
   "min": -0.13020710595441287,
   "max": 0.7557674082585883,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:45+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:06+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

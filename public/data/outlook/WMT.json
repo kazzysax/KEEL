@@ -5,39 +5,39 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +19%; past 12 months: +10% (historical closes).",
+   "text": "Past 3 months: +18%; past 12 months: +11% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
    "text": "Trades +4% vs its 200-day average and -8% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "Walmart stock is down over the last month, but shorting WMT puts is working",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/walmart-stock-is-down-over-the-last-month-but-shorting-wmt-puts-is-working/ar-AA2jRVaq?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-19T02:04:44+00:00"
+   "text": "Walmart stock looks pricey. This put spread could cash in on weakness.",
+   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/walmart-stock-looks-pricey-this-put-spread-could-cash-in-on-weakness/ar-AA2jx3qo?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-14T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Walmart stock is trending today: What's going on?",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/walmart-stock-is-trending-today-whats-going-on/ar-AA2kulDk?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-29T02:04:44+00:00"
+   "text": "Costco Stock Is About to Beat Walmart for the First Time Since 2023",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-beat-walmart-first-180232807.html",
+   "publishedAt": "2026-12-30T02:11:05+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.06529517458163325,
-  "p50": 0.19645474823878883,
+  "p50": 0.19611946298367489,
   "p95": 0.6397938671274521,
   "min": -0.1511637091502398,
   "max": 0.9019919854400682,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:44+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:05+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

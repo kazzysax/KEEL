@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +9%; past 12 months: +37% (historical closes).",
+   "text": "Past 3 months: +8%; past 12 months: +36% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades +10% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades +9% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "CocaCola Company (The) (KO) Is a Trending Stock: Facts to Know Before Betting on It",
-   "sourceUrl": "https://www.msn.com/en-us/money/general/cocacola-company-the-ko-is-a-trending-stock-facts-to-know-before-betting-on-it/ar-AA2kCajL?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-31T02:04:45+00:00"
+   "text": "$1 Million In Coca-Cola Paid Off, Mostly In 2026",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/1-million-coca-cola-paid-154013078.html",
+   "publishedAt": "2026-12-30T02:11:05+00:00"
   },
   {
    "kind": "news",
-   "text": "Coca-Cola Is the Most Boring Stock I Own. After 64 Years of Dividend Raises, I'll Never Sell.",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/coca-cola-is-the-most-boring-stock-i-own-after-64-years-of-dividend-raises-i-ll-never-sell/ar-AA2iiiIu?ocid=BingNewsVerp",
-   "publishedAt": "2026-11-26T00:00:00+00:00"
+   "text": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/coca-cola-is-up-36-making-it-one-of-the-best-performing-dow-jones-stocks-this-year-is-there-more-room-to-run/ar-AA2j2jBT?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-07T00:00:00+00:00"
   },
   {
    "kind": "news",
-   "text": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
-   "sourceUrl": "https://www.msn.com/en-us/news/other/nike-vs-coca-cola-which-dividend-stock-is-the-better-buy-over-the-next-5-years/ar-AA2jgCaN?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-10T00:00:00+00:00"
+   "text": "Coca-Cola Stock Is Up 35% in 2026. Here's Why It Can Still Beat the Market in 2027.",
+   "sourceUrl": "https://www.msn.com/en-us/news/other/coca-cola-stock-is-up-35-in-2026-heres-why-it-can-still-beat-the-market-in-2027/ar-AA2jBINu?ocid=BingNewsVerp",
+   "publishedAt": "2026-12-15T00:00:00+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.042607687308114595,
   "p50": 0.12939030604499213,
-  "p95": 0.3439718704679757,
+  "p95": 0.3440841839708719,
   "min": -0.15396303665947697,
   "max": 0.4469137429921173,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:45+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:05+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

@@ -5,45 +5,45 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: -10%; past 12 months: -5% (historical closes).",
+   "text": "Past 3 months: -11%; past 12 months: -6% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades +3% vs its 200-day average and -17% from its 52-week high.",
+   "text": "Trades +1% vs its 200-day average and -18% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "news",
-   "text": "Why Microsoft stock could be the top Dow name to bet on for a bounce in 2027",
-   "sourceUrl": "https://www.msn.com/en-us/money/top-stocks/why-microsoft-stock-could-be-the-top-dow-name-to-bet-on-for-a-bounce-in-2027/ar-AA2kyyB9?ocid=BingNewsVerp",
-   "publishedAt": "2026-12-30T02:04:44+00:00"
+   "text": "Dan Ives Top Stock Picks for 2027: Microsoft, Amazon and Apple Lead His AI Bets,...",
+   "sourceUrl": "https://www.benzinga.com/markets/equities/26/12/64523257/dan-ives-top-stock-picks-for-2027-microsoft-amazon-and-apple-lead-his-ai-bets-palantir-and-crowdstrike-also-make-the-list",
+   "publishedAt": "2026-12-31T02:11:04+00:00"
   },
   {
    "kind": "news",
-   "text": "Why Rates Are The Wrong Guide To Microsoft Stock",
-   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/why-rates-wrong-guide-microsoft-131520565.html",
-   "publishedAt": "2026-12-20T02:04:44+00:00"
+   "text": "LTS:0QYP Stock Price, Guru Trades & News | Microsoft Corp - GuruFocus",
+   "sourceUrl": "https://www.gurufocus.com/stock/MSFT/summary",
+   "publishedAt": "2027-01-01T02:11:04+00:00"
   },
   {
    "kind": "news",
-   "text": "A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",
-   "sourceUrl": "https://finance.yahoo.com/markets/options/articles/rare-beatdown-microsoft-stock-presents-142959280.html",
-   "publishedAt": "2026-12-24T02:04:44+00:00"
+   "text": "Microsoft Stock Is Set to End 2026 Lower: What's Going On? - Microsoft...",
+   "sourceUrl": "https://www.benzinga.com/trading-ideas/movers/26/12/64537922/microsoft-stock-is-set-to-end-2026-lower-whats-going-on",
+   "publishedAt": "2027-01-01T02:11:04+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.21986612101956837,
-  "p50": 0.19747113665125582,
+  "p50": 0.19706281635448342,
   "p95": 0.5858928378352137,
   "min": -0.35316074795396846,
   "max": 0.7731916500710374,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:44+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:04+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }

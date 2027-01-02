@@ -5,15 +5,21 @@
  "reasons": [
   {
    "kind": "price",
-   "text": "Past 3 months: +2%; past 12 months: -3% (historical closes).",
+   "text": "Past 3 months: +0%; past 12 months: -4% (historical closes).",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
   },
   {
    "kind": "price",
-   "text": "Trades -2% vs its 200-day average and -5% from its 52-week high.",
+   "text": "Trades -3% vs its 200-day average and -6% from its 52-week high.",
    "sourceUrl": null,
-   "publishedAt": "2026-12-30"
+   "publishedAt": "2026-12-31"
+  },
+  {
+   "kind": "news",
+   "text": "Stocks end year on four-month losing streak for first time since 1941",
+   "sourceUrl": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+   "publishedAt": "2027-01-01T02:11:08+00:00"
   },
   {
    "kind": "news",
@@ -23,27 +29,21 @@
   },
   {
    "kind": "news",
-   "text": "Stocks end year on four-month losing streak for first time since 1941",
-   "sourceUrl": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
-   "publishedAt": "2026-12-31T22:04:48+00:00"
-  },
-  {
-   "kind": "news",
-   "text": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks - The...",
-   "sourceUrl": "https://www.therepublic.com/2026/12/31/average-us-30-year-mortgage-rate-rises-to-7-25-the-highest-in-six-weeks/",
-   "publishedAt": "2026-12-31T17:04:48+00:00"
+   "text": "The 10-Year Treasury Just Had Its Worst New Year\u2019s Eve Since Records Began in 19...",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-just-had-worst-183252196.html",
+   "publishedAt": "2027-01-01T18:11:08+00:00"
   }
  ],
  "historical12m": {
   "p5": -0.13551996194849103,
-  "p50": -0.017608869914807146,
+  "p50": -0.017630765328564557,
   "p95": 0.08112693489894696,
   "min": -0.18228717258502647,
   "max": 0.12187064774468692,
-  "windows": 1508
+  "windows": 1509
  },
- "asOf": "2027-01-01T02:04:48+00:00",
- "priceAsOf": "2026-12-30",
+ "asOf": "2027-01-02T02:11:08+00:00",
+ "priceAsOf": "2026-12-31",
  "method": "rules+headline-lexicon",
  "disclaimer": "Automated summary of linked sources and past prices. Not investment advice. Past returns do not predict future results."
 }
